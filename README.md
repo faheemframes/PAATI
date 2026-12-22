@@ -115,6 +115,25 @@ See [`scam_intel/data/README.md`](scam_intel/data/README.md) for the full proven
 
 ---
 
+### 4.4 Reinforcement Learning Tactic Policy (Simulation Only)
+
+`scam_intel/rl/` learns which tactic to use next (stall, act confused, feign compliance, ask for payment details, read back) with tabular Q-learning using lambda-returns. The scammer simulator is hand-written: its patience, suspicion and disclosure numbers are **assumptions, not estimates from real calls**. The policy is not wired into the live voice agent.
+
+Mean ± standard deviation over 10 training seeds, 4,000 evaluation calls per seed:
+
+| Policy | Details confirmed per call (seen scammers) | Details confirmed per call (held-out scammers) | Reward (seen / held-out) |
+|---|---:|---:|---:|
+| Random | 0.338 ± 0.010 | 0.168 ± 0.006 | 2.55 / 1.68 |
+| Hand-written rule (tuned on seen scammers) | 1.225 ± 0.013 | 0.711 ± 0.013 | 5.10 / 3.30 |
+| **Q-learning** | **1.591 ± 0.044** | **1.009 ± 0.056** | **6.45 / 4.47** |
+
+- **What went wrong first:** the first version scored below random, because the state left out the agent's own earlier moves and every opening looked equally good. Adding rapport and probe counts, and using longer returns, fixed it. The change was diagnosed on the training scammers, but the first version's held-out scores had already been seen.
+- **Weak spot:** every policy confirms fewer details on the unseen scammer types.
+
+```bash
+PYTHONPATH=. python -m scam_intel.rl.evaluate   # about 20 s, writes scam_intel/artifacts/rl_policy_metrics.json
+```
+
 ## 5. Failure Cases (Error Analysis)
 
 ### Classifier Failures (Real Examples from Saved Eval Outputs)

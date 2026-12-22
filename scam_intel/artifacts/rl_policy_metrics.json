@@ -1,0 +1,93 @@
+{
+  "is_simulation": true,
+  "seeds": 10,
+  "train_episodes": 60000,
+  "eval_episodes_per_seed": 4000,
+  "seconds": 21.1,
+  "results": {
+    "seen/random": {
+      "reward": {
+        "mean": 2.545,
+        "std": 0.038
+      },
+      "confirmed": {
+        "mean": 0.338,
+        "std": 0.01
+      },
+      "turns": {
+        "mean": 12.164,
+        "std": 0.13
+      }
+    },
+    "seen/rule": {
+      "reward": {
+        "mean": 5.095,
+        "std": 0.039
+      },
+      "confirmed": {
+        "mean": 1.225,
+        "std": 0.013
+      },
+      "turns": {
+        "mean": 12.863,
+        "std": 0.056
+      }
+    },
+    "seen/q_learning": {
+      "reward": {
+        "mean": 6.446,
+        "std": 0.166
+      },
+      "confirmed": {
+        "mean": 1.591,
+        "std": 0.044
+      },
+      "turns": {
+        "mean": 15.23,
+        "std": 0.415
+      }
+    },
+    "held_out/random": {
+      "reward": {
+        "mean": 1.677,
+        "std": 0.023
+      },
+      "confirmed": {
+        "mean": 0.168,
+        "std": 0.006
+      },
+      "turns": {
+        "mean": 9.713,
+        "std": 0.075
+      }
+    },
+    "held_out/rule": {
+      "reward": {
+        "mean": 3.298,
+        "std": 0.042
+      },
+      "confirmed": {
+        "mean": 0.711,
+        "std": 0.013
+      },
+      "turns": {
+        "mean": 10.777,
+        "std": 0.047
+      }
+    },
+    "held_out/q_learning": {
+      "reward": {
+        "mean": 4.466,
+        "std": 0.21
+      },
+      "confirmed": {
+        "mean": 1.009,
+        "std": 0.056
+      },
+      "turns": {
+        "mean": 13.029,
+        "std": 0.443
+      }
+    }
+  }
+}
