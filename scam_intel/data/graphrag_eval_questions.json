@@ -1,0 +1,260 @@
+[
+  {
+    "id": "q01",
+    "category": "shared_phone",
+    "question": "Which bank accounts share the phone number 9000001001?",
+    "expected_entities": ["990011000001", "990011000002"],
+    "expected_calls": ["conv_01", "conv_02"],
+    "should_abstain": false
+  },
+  {
+    "id": "q02",
+    "category": "shared_phone",
+    "question": "Which conversations mention phone number 9000002001?",
+    "expected_entities": ["conv_06", "conv_07"],
+    "expected_calls": ["conv_06", "conv_07"],
+    "should_abstain": false
+  },
+  {
+    "id": "q03",
+    "category": "shared_phone",
+    "question": "Which accounts are linked via phone number 9000001002?",
+    "expected_entities": ["990011000003"],
+    "expected_calls": ["conv_04", "conv_05"],
+    "should_abstain": false
+  },
+  {
+    "id": "q04",
+    "category": "shared_phone",
+    "question": "Which conversations share phone number 9000003001?",
+    "expected_entities": ["conv_10", "conv_12"],
+    "expected_calls": ["conv_10", "conv_12"],
+    "should_abstain": false
+  },
+  {
+    "id": "q05",
+    "category": "shared_phone",
+    "question": "Which conversations share phone number 9000003002?",
+    "expected_entities": ["conv_11", "conv_13"],
+    "expected_calls": ["conv_11", "conv_13"],
+    "should_abstain": false
+  },
+  {
+    "id": "q06",
+    "category": "shared_upi",
+    "question": "Which conversations used the UPI ID verify.desk01@okdemo?",
+    "expected_entities": ["conv_03", "conv_04"],
+    "expected_calls": ["conv_03", "conv_04"],
+    "should_abstain": false
+  },
+  {
+    "id": "q07",
+    "category": "shared_upi",
+    "question": "Which conversations and bank accounts are linked to UPI ID customs.clear@mockupi?",
+    "expected_entities": ["conv_06", "conv_08", "conv_09", "990022000001", "990022000002"],
+    "expected_calls": ["conv_06", "conv_08", "conv_09"],
+    "should_abstain": false
+  },
+  {
+    "id": "q08",
+    "category": "shared_upi",
+    "question": "Which conversations used UPI ID rbi.hold@simpay?",
+    "expected_entities": ["conv_14", "conv_15", "conv_16"],
+    "expected_calls": ["conv_14", "conv_15", "conv_16"],
+    "should_abstain": false
+  },
+  {
+    "id": "q09",
+    "category": "shared_upi",
+    "question": "Which calls share the UPI ID rbi.kyc01@fakebank?",
+    "expected_entities": ["conv_12", "conv_13"],
+    "expected_calls": ["conv_12", "conv_13"],
+    "should_abstain": false
+  },
+  {
+    "id": "q10",
+    "category": "shared_account",
+    "question": "Which conversations mention bank account 990011000002?",
+    "expected_entities": ["conv_02", "conv_03"],
+    "expected_calls": ["conv_02", "conv_03"],
+    "should_abstain": false
+  },
+  {
+    "id": "q11",
+    "category": "shared_account",
+    "question": "Which conversations share bank account 990022000001?",
+    "expected_entities": ["conv_07", "conv_08"],
+    "expected_calls": ["conv_07", "conv_08"],
+    "should_abstain": false
+  },
+  {
+    "id": "q12",
+    "category": "shared_account",
+    "question": "Which conversations and phones are linked to bank account 990033000001?",
+    "expected_entities": ["conv_10", "conv_11", "9000003001", "9000003002"],
+    "expected_calls": ["conv_10", "conv_11"],
+    "should_abstain": false
+  },
+  {
+    "id": "q13",
+    "category": "shared_ifsc",
+    "question": "Which bank accounts share IFSC code DEMO0001001?",
+    "expected_entities": ["990011000001", "990011000002"],
+    "expected_calls": ["conv_01", "conv_02"],
+    "should_abstain": false
+  },
+  {
+    "id": "q14",
+    "category": "shared_ifsc",
+    "question": "Which bank accounts share IFSC code TEST0004001?",
+    "expected_entities": ["990044000001", "990044000002"],
+    "expected_calls": ["conv_14", "conv_16"],
+    "should_abstain": false
+  },
+  {
+    "id": "q15",
+    "category": "ring_membership",
+    "question": "Which conversations belong to the same connected mule ring as conv_01?",
+    "expected_entities": ["conv_01", "conv_02", "conv_03", "conv_04", "conv_05"],
+    "expected_calls": ["conv_01", "conv_02", "conv_03", "conv_04", "conv_05"],
+    "should_abstain": false
+  },
+  {
+    "id": "q16",
+    "category": "ring_membership",
+    "question": "Which conversations belong to the same connected mule ring as conv_06?",
+    "expected_entities": ["conv_06", "conv_07", "conv_08", "conv_09"],
+    "expected_calls": ["conv_06", "conv_07", "conv_08", "conv_09"],
+    "should_abstain": false
+  },
+  {
+    "id": "q17",
+    "category": "ring_membership",
+    "question": "Which conversations belong to the same connected mule ring as conv_10?",
+    "expected_entities": ["conv_10", "conv_11", "conv_12", "conv_13"],
+    "expected_calls": ["conv_10", "conv_11", "conv_12", "conv_13"],
+    "should_abstain": false
+  },
+  {
+    "id": "q18",
+    "category": "ring_membership",
+    "question": "Which conversations belong to the same connected mule ring as conv_14?",
+    "expected_entities": ["conv_14", "conv_15", "conv_16"],
+    "expected_calls": ["conv_14", "conv_15", "conv_16"],
+    "should_abstain": false
+  },
+  {
+    "id": "q19",
+    "category": "multi_hop",
+    "question": "How is bank account 990011000001 connected to bank account 990011000003?",
+    "expected_entities": ["conv_01", "conv_02", "conv_03", "conv_04", "conv_05", "9000001001", "990011000002", "verify.desk01@okdemo", "9000001002"],
+    "expected_calls": ["conv_01", "conv_02", "conv_03", "conv_04", "conv_05"],
+    "should_abstain": false
+  },
+  {
+    "id": "q20",
+    "category": "multi_hop",
+    "question": "Is bank account 990055000001 connected to any other conversation or ring?",
+    "expected_entities": ["conv_17"],
+    "expected_calls": ["conv_17"],
+    "should_abstain": false,
+    "expected_isolated": true
+  },
+  {
+    "id": "q21",
+    "category": "multi_hop",
+    "question": "Is conv_01 connected to conv_06 in the mule graph?",
+    "expected_entities": ["conv_01", "conv_06"],
+    "expected_calls": [],
+    "should_abstain": false,
+    "expected_connected": false
+  },
+  {
+    "id": "q22",
+    "category": "hub_centrality",
+    "question": "Which UPI IDs appear in the most conversations (3 calls each)?",
+    "expected_entities": ["customs.clear@mockupi", "rbi.hold@simpay"],
+    "expected_calls": [],
+    "should_abstain": false
+  },
+  {
+    "id": "q23",
+    "category": "aggregation",
+    "question": "How many distinct mule rings (connected components with 2 or more calls) exist in the graph?",
+    "expected_entities": ["4"],
+    "expected_number": 4,
+    "should_abstain": false
+  },
+  {
+    "id": "q24",
+    "category": "aggregation",
+    "question": "Which conversation contains an unconfirmed bank account because the caller hung up?",
+    "expected_entities": ["conv_18", "990066000001"],
+    "expected_calls": ["conv_18"],
+    "should_abstain": false
+  },
+  {
+    "id": "q25",
+    "category": "evidence_quote",
+    "question": "What identifier did the scammer give in conv_10 using spoken words for digits?",
+    "expected_entities": ["990033000001"],
+    "expected_calls": ["conv_10"],
+    "should_abstain": false
+  },
+  {
+    "id": "q26",
+    "category": "negative_abstention",
+    "question": "Which conversations mention bank account 888877776666?",
+    "expected_entities": [],
+    "expected_calls": [],
+    "should_abstain": true
+  },
+  {
+    "id": "q27",
+    "category": "negative_abstention",
+    "question": "Which accounts share the UPI ID fake.unknown@okdemo?",
+    "expected_entities": [],
+    "expected_calls": [],
+    "should_abstain": true
+  },
+  {
+    "id": "q28",
+    "category": "negative_abstention",
+    "question": "What is the real home address of Inspector Rajesh Verma?",
+    "expected_entities": [],
+    "expected_calls": [],
+    "should_abstain": true
+  },
+  {
+    "id": "q29",
+    "category": "node_attribute_hard",
+    "question": "Which agency did the caller claim to represent in conv_14?",
+    "expected_entities": ["conv_14", "ed"],
+    "expected_calls": ["conv_14"],
+    "should_abstain": false
+  },
+  {
+    "id": "q30",
+    "category": "node_attribute_hard",
+    "question": "What was the total amount in INR demanded across conv_01 and conv_02?",
+    "expected_entities": ["700000"],
+    "expected_calls": ["conv_01", "conv_02"],
+    "should_abstain": false
+  },
+  {
+    "id": "q31",
+    "category": "temporal_hard",
+    "question": "Which conversations took place on or after 2026-11-16?",
+    "expected_entities": ["conv_15", "conv_16", "conv_17", "conv_18"],
+    "expected_calls": ["conv_15", "conv_16", "conv_17", "conv_18"],
+    "should_abstain": false
+  },
+  {
+    "id": "q32",
+    "category": "node_attribute_hard",
+    "question": "Which mule account belongs to the same ring as conv_06 and was mentioned in conv_09?",
+    "expected_entities": ["990022000002", "conv_09"],
+    "expected_calls": ["conv_06", "conv_09"],
+    "should_abstain": false
+  }
+]

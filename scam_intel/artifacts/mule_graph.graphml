@@ -1,0 +1,938 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d17" for="edge" attr.name="confirmed" attr.type="long" />
+  <key id="d16" for="edge" attr.name="quote" attr.type="string" />
+  <key id="d15" for="edge" attr.name="turn_index" attr.type="long" />
+  <key id="d14" for="edge" attr.name="edge_type" attr.type="string" />
+  <key id="d13" for="node" attr.name="call_count" attr.type="long" />
+  <key id="d12" for="node" attr.name="first_seen_date" attr.type="string" />
+  <key id="d11" for="node" attr.name="value" attr.type="string" />
+  <key id="d10" for="node" attr.name="betweenness" attr.type="double" />
+  <key id="d9" for="node" attr.name="degree" attr.type="long" />
+  <key id="d8" for="node" attr.name="is_multi_call_ring" attr.type="long" />
+  <key id="d7" for="node" attr.name="ring_id" attr.type="string" />
+  <key id="d6" for="node" attr.name="stage" attr.type="string" />
+  <key id="d5" for="node" attr.name="call_date" attr.type="string" />
+  <key id="d4" for="node" attr.name="amount_inr" attr.type="long" />
+  <key id="d3" for="node" attr.name="claimed_agency" attr.type="string" />
+  <key id="d2" for="node" attr.name="persona" attr.type="string" />
+  <key id="d1" for="node" attr.name="label" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="call:conv_01">
+      <data key="d0">call</data>
+      <data key="d1">conv_01</data>
+      <data key="d2">paatti</data>
+      <data key="d3">CBI</data>
+      <data key="d4">450000</data>
+      <data key="d5">2026-11-02</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0094</data>
+    </node>
+    <node id="call:conv_02">
+      <data key="d0">call</data>
+      <data key="d1">conv_02</data>
+      <data key="d2">dadi</data>
+      <data key="d3">ED</data>
+      <data key="d4">250000</data>
+      <data key="d5">2026-11-03</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0265</data>
+    </node>
+    <node id="call:conv_03">
+      <data key="d0">call</data>
+      <data key="d1">conv_03</data>
+      <data key="d2">thatha</data>
+      <data key="d3">Mumbai Police</data>
+      <data key="d4">300000</data>
+      <data key="d5">2026-11-04</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0314</data>
+    </node>
+    <node id="call:conv_04">
+      <data key="d0">call</data>
+      <data key="d1">conv_04</data>
+      <data key="d2">ammamma</data>
+      <data key="d3">CBI</data>
+      <data key="d4">180000</data>
+      <data key="d5">2026-11-05</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0045</data>
+    </node>
+    <node id="call:conv_05">
+      <data key="d0">call</data>
+      <data key="d1">conv_05</data>
+      <data key="d2">ajji</data>
+      <data key="d3">unknown</data>
+      <data key="d4">150000</data>
+      <data key="d5">2026-11-06</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0131</data>
+    </node>
+    <node id="call:conv_06">
+      <data key="d0">call</data>
+      <data key="d1">conv_06</data>
+      <data key="d2">ammachi</data>
+      <data key="d3">Courier (FedEx/DHL)</data>
+      <data key="d4">200000</data>
+      <data key="d5">2026-11-07</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0057</data>
+    </node>
+    <node id="call:conv_07">
+      <data key="d0">call</data>
+      <data key="d1">conv_07</data>
+      <data key="d2">thakuma</data>
+      <data key="d3">Customs</data>
+      <data key="d4">90000</data>
+      <data key="d5">2026-11-08</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0034</data>
+    </node>
+    <node id="call:conv_08">
+      <data key="d0">call</data>
+      <data key="d1">conv_08</data>
+      <data key="d2">aaji</data>
+      <data key="d3">NCB</data>
+      <data key="d4">125000</data>
+      <data key="d5">2026-11-09</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0121</data>
+    </node>
+    <node id="call:conv_09">
+      <data key="d0">call</data>
+      <data key="d1">conv_09</data>
+      <data key="d2">ba</data>
+      <data key="d3">Courier (FedEx/DHL)</data>
+      <data key="d4">85000</data>
+      <data key="d5">2026-11-10</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">4</data>
+      <data key="d10">0.0196</data>
+    </node>
+    <node id="call:conv_10">
+      <data key="d0">call</data>
+      <data key="d1">conv_10</data>
+      <data key="d2">bauji</data>
+      <data key="d3">TRAI</data>
+      <data key="d4">95000</data>
+      <data key="d5">2026-11-11</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0107</data>
+    </node>
+    <node id="call:conv_11">
+      <data key="d0">call</data>
+      <data key="d1">conv_11</data>
+      <data key="d2">uncle</data>
+      <data key="d3">TRAI</data>
+      <data key="d4">70000</data>
+      <data key="d5">2026-11-12</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0064</data>
+    </node>
+    <node id="call:conv_12">
+      <data key="d0">call</data>
+      <data key="d1">conv_12</data>
+      <data key="d2">dadaji</data>
+      <data key="d3">unknown</data>
+      <data key="d4">55000</data>
+      <data key="d5">2026-11-13</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">4</data>
+      <data key="d10">0.0177</data>
+    </node>
+    <node id="call:conv_13">
+      <data key="d0">call</data>
+      <data key="d1">conv_13</data>
+      <data key="d2">paatti</data>
+      <data key="d3">Cyber Crime Police</data>
+      <data key="d4">40000</data>
+      <data key="d5">2026-11-14</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.006</data>
+    </node>
+    <node id="call:conv_14">
+      <data key="d0">call</data>
+      <data key="d1">conv_14</data>
+      <data key="d2">paatti</data>
+      <data key="d3">ED</data>
+      <data key="d4">120000</data>
+      <data key="d5">2026-11-15</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">4</data>
+      <data key="d10">0.0095</data>
+    </node>
+    <node id="call:conv_15">
+      <data key="d0">call</data>
+      <data key="d1">conv_15</data>
+      <data key="d2">dadi</data>
+      <data key="d3">Income Tax Department</data>
+      <data key="d4">65000</data>
+      <data key="d5">2026-11-16</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0012</data>
+    </node>
+    <node id="call:conv_16">
+      <data key="d0">call</data>
+      <data key="d1">conv_16</data>
+      <data key="d2">aaji</data>
+      <data key="d3">ED</data>
+      <data key="d4">110000</data>
+      <data key="d5">2026-11-17</data>
+      <data key="d6">extraction</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">4</data>
+      <data key="d10">0.0113</data>
+    </node>
+    <node id="call:conv_17">
+      <data key="d0">call</data>
+      <data key="d1">conv_17</data>
+      <data key="d2">thatha</data>
+      <data key="d3">Customs</data>
+      <data key="d4">75000</data>
+      <data key="d5">2026-11-18</data>
+      <data key="d6">extraction</data>
+      <data key="d7">SOLO_01</data>
+      <data key="d8">0</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0024</data>
+    </node>
+    <node id="call:conv_18">
+      <data key="d0">call</data>
+      <data key="d1">conv_18</data>
+      <data key="d2">ba</data>
+      <data key="d3">CBI</data>
+      <data key="d4">50000</data>
+      <data key="d5">2026-11-19</data>
+      <data key="d6">extraction</data>
+      <data key="d7">SOLO_02</data>
+      <data key="d8">0</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0008</data>
+    </node>
+    <node id="account:990011000001">
+      <data key="d0">account_number</data>
+      <data key="d1">990011000001</data>
+      <data key="d11">990011000001</data>
+      <data key="d12">2026-11-02</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990011000002">
+      <data key="d0">account_number</data>
+      <data key="d1">990011000002</data>
+      <data key="d11">990011000002</data>
+      <data key="d12">2026-11-03</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0286</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="account:990011000003">
+      <data key="d0">account_number</data>
+      <data key="d1">990011000003</data>
+      <data key="d11">990011000003</data>
+      <data key="d12">2026-11-06</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990022000001">
+      <data key="d0">account_number</data>
+      <data key="d1">990022000001</data>
+      <data key="d11">990022000001</data>
+      <data key="d12">2026-11-08</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.002</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="account:990022000002">
+      <data key="d0">account_number</data>
+      <data key="d1">990022000002</data>
+      <data key="d11">990022000002</data>
+      <data key="d12">2026-11-10</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990033000001">
+      <data key="d0">account_number</data>
+      <data key="d1">990033000001</data>
+      <data key="d11">990033000001</data>
+      <data key="d12">2026-11-11</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0026</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="account:990033000002">
+      <data key="d0">account_number</data>
+      <data key="d1">990033000002</data>
+      <data key="d11">990033000002</data>
+      <data key="d12">2026-11-13</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990044000001">
+      <data key="d0">account_number</data>
+      <data key="d1">990044000001</data>
+      <data key="d11">990044000001</data>
+      <data key="d12">2026-11-15</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990044000002">
+      <data key="d0">account_number</data>
+      <data key="d1">990044000002</data>
+      <data key="d11">990044000002</data>
+      <data key="d12">2026-11-17</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990055000001">
+      <data key="d0">account_number</data>
+      <data key="d1">990055000001</data>
+      <data key="d11">990055000001</data>
+      <data key="d12">2026-11-18</data>
+      <data key="d7">SOLO_01</data>
+      <data key="d8">0</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="account:990066000001">
+      <data key="d0">account_number</data>
+      <data key="d1">990066000001</data>
+      <data key="d11">990066000001</data>
+      <data key="d12">2026-11-19</data>
+      <data key="d7">SOLO_02</data>
+      <data key="d8">0</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="ifsc:DEMO0001001">
+      <data key="d0">ifsc</data>
+      <data key="d1">DEMO0001001</data>
+      <data key="d11">DEMO0001001</data>
+      <data key="d12">2026-11-02</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0073</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="ifsc:DEMO0001002">
+      <data key="d0">ifsc</data>
+      <data key="d1">DEMO0001002</data>
+      <data key="d11">DEMO0001002</data>
+      <data key="d12">2026-11-04</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0151</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="ifsc:MOCK0002001">
+      <data key="d0">ifsc</data>
+      <data key="d1">MOCK0002001</data>
+      <data key="d11">MOCK0002001</data>
+      <data key="d12">2026-11-08</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.002</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="ifsc:MOCK0002002">
+      <data key="d0">ifsc</data>
+      <data key="d1">MOCK0002002</data>
+      <data key="d11">MOCK0002002</data>
+      <data key="d12">2026-11-10</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="ifsc:MOCK0005001">
+      <data key="d0">ifsc</data>
+      <data key="d1">MOCK0005001</data>
+      <data key="d11">MOCK0005001</data>
+      <data key="d12">2026-11-18</data>
+      <data key="d7">SOLO_01</data>
+      <data key="d8">0</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="ifsc:TEST0003001">
+      <data key="d0">ifsc</data>
+      <data key="d1">TEST0003001</data>
+      <data key="d11">TEST0003001</data>
+      <data key="d12">2026-11-11</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0026</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="ifsc:TEST0003002">
+      <data key="d0">ifsc</data>
+      <data key="d1">TEST0003002</data>
+      <data key="d11">TEST0003002</data>
+      <data key="d12">2026-11-13</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="ifsc:TEST0004001">
+      <data key="d0">ifsc</data>
+      <data key="d1">TEST0004001</data>
+      <data key="d11">TEST0004001</data>
+      <data key="d12">2026-11-15</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0033</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="ifsc:TEST0006001">
+      <data key="d0">ifsc</data>
+      <data key="d1">TEST0006001</data>
+      <data key="d11">TEST0006001</data>
+      <data key="d12">2026-11-19</data>
+      <data key="d7">SOLO_02</data>
+      <data key="d8">0</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="phone:9000001001">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000001001</data>
+      <data key="d11">9000001001</data>
+      <data key="d12">2026-11-02</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0073</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="phone:9000001002">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000001002</data>
+      <data key="d11">9000001002</data>
+      <data key="d12">2026-11-05</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0029</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="phone:9000002001">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000002001</data>
+      <data key="d11">9000002001</data>
+      <data key="d12">2026-11-07</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.003</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="phone:9000002002">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000002002</data>
+      <data key="d11">9000002002</data>
+      <data key="d12">2026-11-10</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="phone:9000003001">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000003001</data>
+      <data key="d11">9000003001</data>
+      <data key="d12">2026-11-11</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0109</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="phone:9000003002">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000003002</data>
+      <data key="d11">9000003002</data>
+      <data key="d12">2026-11-12</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0054</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="phone:9000004001">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000004001</data>
+      <data key="d11">9000004001</data>
+      <data key="d12">2026-11-15</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0011</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="phone:9000004002">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000004002</data>
+      <data key="d11">9000004002</data>
+      <data key="d12">2026-11-17</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="phone:9000005001">
+      <data key="d0">phone_number</data>
+      <data key="d1">9000005001</data>
+      <data key="d11">9000005001</data>
+      <data key="d12">2026-11-18</data>
+      <data key="d7">SOLO_01</data>
+      <data key="d8">0</data>
+      <data key="d9">1</data>
+      <data key="d10">0.0</data>
+      <data key="d13">1</data>
+    </node>
+    <node id="upi:customs.clear@mockupi">
+      <data key="d0">upi_id</data>
+      <data key="d1">customs.clear@mockupi</data>
+      <data key="d11">customs.clear@mockupi</data>
+      <data key="d12">2026-11-07</data>
+      <data key="d7">RING_02</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0215</data>
+      <data key="d13">3</data>
+    </node>
+    <node id="upi:rbi.hold@simpay">
+      <data key="d0">upi_id</data>
+      <data key="d1">rbi.hold@simpay</data>
+      <data key="d11">rbi.hold@simpay</data>
+      <data key="d12">2026-11-15</data>
+      <data key="d7">RING_04</data>
+      <data key="d8">1</data>
+      <data key="d9">3</data>
+      <data key="d10">0.0079</data>
+      <data key="d13">3</data>
+    </node>
+    <node id="upi:rbi.kyc01@fakebank">
+      <data key="d0">upi_id</data>
+      <data key="d1">rbi.kyc01@fakebank</data>
+      <data key="d11">rbi.kyc01@fakebank</data>
+      <data key="d12">2026-11-13</data>
+      <data key="d7">RING_03</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.0071</data>
+      <data key="d13">2</data>
+    </node>
+    <node id="upi:verify.desk01@okdemo">
+      <data key="d0">upi_id</data>
+      <data key="d1">verify.desk01@okdemo</data>
+      <data key="d11">verify.desk01@okdemo</data>
+      <data key="d12">2026-11-04</data>
+      <data key="d7">RING_01</data>
+      <data key="d8">1</data>
+      <data key="d9">2</data>
+      <data key="d10">0.009</data>
+      <data key="d13">2</data>
+    </node>
+    <edge source="call:conv_01" target="ifsc:DEMO0001001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">3</data>
+      <data key="d16">4,50,000 to RBI safe account 990011000001, IFSC DEMO0001001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_01" target="account:990011000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">3</data>
+      <data key="d16">Transfer Rs 4,50,000 to RBI safe account 990011000001, IFSC DEMO0001001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_01" target="phone:9000001001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">5</data>
+      <data key="d16">transfer send screenshot on WhatsApp to 9000001001.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_02" target="ifsc:DEMO0001001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">verification deposit to account 990011000002, IFSC DEMO0001001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_02" target="account:990011000002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">2,50,000 verification deposit to account 990011000002, IFSC DEMO0001001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_02" target="phone:9000001001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Yes correct. Call me on WhatsApp 9000001001 with the receipt.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_03" target="account:990011000002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">send Rs 3,00,000 to verification account 990011000002, IFSC DEMO0001002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_03" target="ifsc:DEMO0001002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">verification account 990011000002, IFSC DEMO0001002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_03" target="upi:verify.desk01@okdemo">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Correct. If bank server fails, pay UPI verify.desk01@okdemo immediately.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_04" target="upi:verify.desk01@okdemo">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">security deposit of Rs 1,80,000 via UPI to verify.desk01@okdemo right now.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_04" target="phone:9000001002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">correct. Send receipt screenshot on WhatsApp to 9000001002.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_05" target="ifsc:DEMO0001002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">1,50,000 to safe account 990011000003, IFSC DEMO0001002. Keep camera on.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_05" target="account:990011000003">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Transfer Rs 1,50,000 to safe account 990011000003, IFSC DEMO0001002. Keep camera on.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_05" target="phone:9000001002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Haan correct. Contact helpline 9000001002 after NEFT.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_06" target="upi:customs.clear@mockupi">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Rs 2,00,000 clearance deposit by UPI to customs.clear@mockupi.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_06" target="phone:9000002001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Yes correct. Call back on 9000002001 if line drops.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_07" target="ifsc:MOCK0002001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">refundable bond to account 990022000001, IFSC MOCK0002001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_07" target="account:990022000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Settle Rs 90,000 refundable bond to account 990022000001, IFSC MOCK0002001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_07" target="phone:9000002001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Correct. Send confirmation on WhatsApp to 9000002001.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_08" target="upi:customs.clear@mockupi">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_08" target="ifsc:MOCK0002001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Rs 1,25,000 to account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_08" target="account:990022000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Transfer Rs 1,25,000 to account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_09" target="ifsc:MOCK0002002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Rs 85,000 to account 990022000002, IFSC MOCK0002002. Text me at 9000002002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_09" target="account:990022000002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Transfer Rs 85,000 to account 990022000002, IFSC MOCK0002002. Text me at 9000002002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_09" target="phone:9000002002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">990022000002, IFSC MOCK0002002. Text me at 9000002002.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_09" target="upi:customs.clear@mockupi">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Haan correct. Also you can use backup UPI customs.clear@mockupi.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_10" target="account:990033000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Pay verification amount Rs 95,000. Note account number nine nine zero zero three three zero zero zero zero zero one.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_10" target="ifsc:TEST0003001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Yes correct. IFSC is TEST0003001. Call me back on 9000003001 if disconnected.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_10" target="phone:9000003001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">correct. IFSC is TEST0003001. Call me back on 9000003001 if disconnected.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_11" target="account:990033000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Transfer Rs 70,000 to safe account 990033000001, IFSC TEST0003001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_11" target="ifsc:TEST0003001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">70,000 to safe account 990033000001, IFSC TEST0003001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_11" target="phone:9000003002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Correct. Send slip on WhatsApp to 9000003002.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_12" target="ifsc:TEST0003002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">or transfer to account 990033000002, IFSC TEST0003002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_12" target="upi:rbi.kyc01@fakebank">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Send by UPI to rbi.kyc01@fakebank or transfer to account 990033000002, IFSC</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_12" target="account:990033000002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">rbi.kyc01@fakebank or transfer to account 990033000002, IFSC TEST0003002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_12" target="phone:9000003001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Haan correct. Contact 9000003001 if UPI fails.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_13" target="phone:9000003002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">UPI rbi.kyc01@fakebank. Send screenshot to 9000003002.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_13" target="upi:rbi.kyc01@fakebank">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Send Rs 40,000 immediately to UPI rbi.kyc01@fakebank. Send screenshot to 9000003002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_14" target="ifsc:TEST0004001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">verification-ku anuppanum. Account 990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_14" target="upi:rbi.hold@simpay">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_14" target="account:990044000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">1,20,000 RBI verification-ku anuppanum. Account 990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_14" target="phone:9000004001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Aama correct. Phone 9000004001.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_15" target="upi:rbi.hold@simpay">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Abhi Rs 65,000 safe deposit bhejo rbi.hold@simpay par ya call karo 9000004001.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_15" target="phone:9000004001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">deposit bhejo rbi.hold@simpay par ya call karo 9000004001.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_16" target="ifsc:TEST0004001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Rs 1,10,000 to account 990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_16" target="account:990044000002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Transfer Rs 1,10,000 to account 990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_16" target="phone:9000004002">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_16" target="upi:rbi.hold@simpay">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">4</data>
+      <data key="d16">Correct. Also backup UPI is rbi.hold@simpay.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_17" target="ifsc:MOCK0005001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">75,000 fine to account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_17" target="account:990055000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Pay Rs 75,000 fine to account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status.</data>
+      <data key="d17">1</data>
+    </edge>
+    <edge source="call:conv_17" target="phone:9000005001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status.</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_18" target="ifsc:TEST0006001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Note account 990066000001, IFSC TEST0006001. Why are you so slow? Install AnyDesk now!</data>
+      <data key="d17">0</data>
+    </edge>
+    <edge source="call:conv_18" target="account:990066000001">
+      <data key="d14">MENTIONED_IN</data>
+      <data key="d15">2</data>
+      <data key="d16">Note account 990066000001, IFSC TEST0006001. Why are you so slow?</data>
+      <data key="d17">0</data>
+    </edge>
+  </graph>
+</graphml>

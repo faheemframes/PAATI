@@ -5,9 +5,17 @@ __pycache__/
 htmlcov/
 *.egg-info/
 .venv/
+.venv-intel/
 node_modules/
 frontend/dist/
 .env
+backend/.env
+.DS_Store
+*.mp4
+launchpt
+brag-output/
+pure-demo/
+scam_intel/artifacts/models/distilbert_scam/
 evals/results/
 backend/data/
 backend/paatti/data/audio_cache/

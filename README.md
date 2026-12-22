@@ -1,237 +1,186 @@
-# 👵 Paatti (பாட்டி) — Autonomous AI Honeypot for Digital Arrest Frauds
+# Paatti — Scam Intelligence Pipeline
 
-> **"Daisy wastes scammers' time. Paatti makes them hand over their mule accounts before the next victim pays."**
+> **Extending [Paatti](docs/PAATTI_HACKATHON_README.md) (Beyond Hacks 2.0 Top 10 Finalist) into an end-to-end financial-fraud ML system: fine-tuned DistilBERT scam detection, stress-tested paraphrased robustness evaluation, SQLite/Postgres mule-account modeling, NetworkX ring detection, and grounded GraphRAG QA.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-paatti.onrender.com-success?style=for-the-badge&logo=render)](https://paatti.onrender.com/)
-[![Beyond Hacks 2.0](https://img.shields.io/badge/Beyond%20Hacks%202.0-Top%2010%20Finalist-orange?style=for-the-badge)](https://paatti.onrender.com/)
-[![Tests](https://img.shields.io/badge/Tests-223%20passing%20(95%25%20cov)-brightgreen?style=for-the-badge)](https://paatti.onrender.com/)
-[![Voice AI](https://img.shields.io/badge/Voice%20AI-Sarvam%20AI%20(Indic)-blue?style=for-the-badge)](https://www.sarvam.ai/)
-[![LLM Engine](https://img.shields.io/badge/LLM-Google%20Gemini%202.5%2F3.5-blueviolet?style=for-the-badge)](https://ai.google.dev/)
-
-**Live Deployment:** [https://paatti.onrender.com/](https://paatti.onrender.com/) *(Note: If waking from dormant free tier, please allow ~30s).*
+[![Live Paatti Demo](https://img.shields.io/badge/Paatti%20App-paatti.onrender.com-success?style=for-the-badge&logo=render)](https://paatti.onrender.com/)
+[![Beyond Hacks 2.0](https://img.shields.io/badge/Beyond%20Hacks%202.0-Top%2010%20Finalist-orange?style=for-the-badge)](docs/PAATTI_HACKATHON_README.md)
+[![PyTorch + HF](https://img.shields.io/badge/Model-DistilBERT%20(PyTorch)-ee4c2c?style=for-the-badge&logo=pytorch)](notebooks/train_distilbert_colab.ipynb)
+[![GraphRAG](https://img.shields.io/badge/GraphRAG-NetworkX%20%2B%20SQLite%20%2B%20Gemini-34d399?style=for-the-badge)](scam_intel/graph/graphrag.py)
 
 ---
 
-## 🏆 Beyond Hacks 2.0 (SRM IST) — Top 10 Finalist
-Built by **Team LockIn** (Faheem, Aarushi, Rayaan, Deepankar).
+## 1. Problem
 
-Following our Top 10 finish, judges and cyber-fraud mentors recommended institutionalizing the pipeline for government and law-enforcement pilots—specifically integrating with **I4C (Indian Cybercrime Coordination Centre)**, the **NCRP 1930 Helpline**, and **telecom/bank fraud prevention consortiums**.
+Indian "digital arrest" scams impersonate CBI, ED, TRAI, Customs, or police over calls and SMS to coerce victims into transferring savings into rotating mule bank accounts and UPI handles. **Paatti** (our Beyond Hacks 2.0 Top 10 hackathon honeypot) keeps scammers on the line using 12 multilingual grandparent personas and extracts bank accounts, IFSC codes, phone numbers, and UPI IDs with verbatim quote verification.
 
----
+This extension adds the downstream **Scam Intelligence Pipeline** needed by a real payments fraud team:
+1. **Message-level scam detection** (`distilbert-base-uncased` fine-tuned in PyTorch vs. TF-IDF + Logistic Regression), stress-tested on **hard negative Indian banking/OTP messages** and **polite/evasive LLM-paraphrased scams**.
+2. **Mule-ring intelligence graph & GraphRAG** — reusing Paatti's `rule_extractor.py` and `validators.py` to populate a normalized SQLite schema (with Postgres DDL), build a typed NetworkX graph, detect connected mule rings, and answer analyst questions strictly from the retrieved subgraph with a zero-hallucination verification guard.
+3. **Interactive Streamlit demo** ([`scam_intel/app.py`](scam_intel/app.py)) and a reproducible **free Colab T4 notebook** ([`notebooks/train_distilbert_colab.ipynb`](notebooks/train_distilbert_colab.ipynb)).
 
-## 🚨 The Problem: The ₹4,057 Crore "Digital Arrest" Epidemic
-
-Between 2022 and 2024, Indian citizens lost over **₹4,057 crore** to "Digital Arrest" scams across nearly 3 lakh complaints:
-1. **The Fear Hook:** Fraudsters impersonate CBI, ED, TRAI, or state police over WhatsApp/Skype video or phone calls. They claim the victim's Aadhaar is linked to money laundering or illicit courier shipments.
-2. **The Extraction:** Under psychological terror, the victim is coerced into liquidating savings and sending money to "RBI verification accounts."
-3. **The Disappearance:** Money jumps through 13+ layers of mule bank accounts in under 30 minutes.
-4. **The Response Gap:** If reported within the **2-hour "Golden Hour"**, 70–80% of funds can be frozen and recovered. After that window, recovery drops to 15–20%.
-
-**Existing fraud tools protect one victim at a time after the money is gone. Paatti traps the scammer's operational infrastructure before the next victim transfers a single rupee.**
+> Originally mirrored from [`Rayaanarora/Paatti`](https://github.com/Rayaanarora/Paatti) (Team LockIn: Faheem, Aarushi, Rayaan, Deepankar). Full hackathon docs remain intact in [`docs/PAATTI_HACKATHON_README.md`](docs/PAATTI_HACKATHON_README.md), [`backend/`](backend/), [`frontend/`](frontend/), and [`docs/`](docs/).
 
 ---
 
-## 💡 How Paatti Works
+## 2. Data Provenance (Real vs. Synthetic Clearly Labeled)
 
-```
-                                      [ THE DIGITAL ARREST TRAP ]
-                                      
-  Scammer Call (Phone / QR / Twilio)
-               │
-               ▼
-   [ Sarvam Saaras v3 STT ] ────────► [ Verbatim Quote Validator ]
-               │                                   │
-               ▼                                   ▼
-      [ Kamala Paatti AI ] ──────────► [ Read-Back Verification Gate ]
-      (Slow, terrified 72yo                     │
-       retired school teacher)                  │ "Account 5021 0034 7781 9920...
-               │                                │  Sariya kanna?"
-               ▼                                ▼
-   [ Sarvam Bulbul Indic TTS ]       [ Scammer Voice: "Haan, correct" ]
-               │                                   │
-               │                                   ▼
-               │                        [ LOCKED MULE INTEL ]
-               │                        • Beneficiary Bank & IFSC
-               │                        • Account / UPI VPA
-               │                        • Time-stamped Verbatim Quote
-               │                        • Cross-Session Sighting Count
-               │                                   │
-               ▼                                   ▼
-     [ Scammer Wastes 30+ Mins ]       [ Golden-Hour Dispatch ]
-     (Complains about slow internet,   • Bank Fraud Desk API Hand-off
-      cat spills milk, misplaced specs) • NCRP 1930 / I4C Portal JSON
-                                       • Court-Admissible Forensic PDF (BNS 318/319)
-```
+See [`scam_intel/data/README.md`](scam_intel/data/README.md) for the full provenance card. Every row carries `source` and `is_synthetic`.
 
----
-
-## 🚀 Start Everything with One Click
-
-Needs [Python 3.11+](https://www.python.org/downloads/) and [Node.js LTS](https://nodejs.org/).
-
-- **Windows:** double-click `start.bat`
-- **Mac / Linux:** run `./start.sh`
-
-It installs dependencies, starts Paatti, creates a public HTTPS link (so the phone mic works), and opens it in your browser. Open that link on the laptop, click **Phone call via QR**, and scan with the phone. Keep the window open during the demo. Optional keys for AI replies and real voice go in `.env` (created on the first run).
-
----
-
-## 👵 Personas: 12 Multilingual Grandparents
-
-Twelve grandparents, each with their own language, region, backstory, and voice, so a repeat caller never meets the same person twice. Pick one on the dashboard, or choose **Random** (or set `PAATTI_PERSONA=random`) for a different one every call.
-
-| Key | Persona | Language | From | Voice Profile |
+| Subset | Real or Synthetic? | Raw / Used Rows | Split | Description |
 |---|---|---|---|---|
-| `paatti` *(default)* | Kamala Paatti | Tamil / Indian English | Mylapore, Chennai | Elderly retired teacher, gentle, hard of hearing |
-| `thatha` | Rangasamy Thatha (male) | Kongu Tamil | Coimbatore | Retired agricultural officer |
-| `dadi` | Sharda Dadi | Hindi | Lucknow | Anxious grandmother, religious, prays during call |
-| `dadaji` | Ramesh Chand Dadaji (male) | Hindi (Marwari touch) | Jaipur | Retired shopkeeper, checks passbook repeatedly |
-| `ammamma` | Lakshmi Ammamma | Telugu | Vijayawada | Devout, offers to do puja for caller |
-| `ajji` | Shantamma Ajji | Kannada | Mysuru | Speaks soft Kannada, checks door latch |
-| `ammachi` | Mariamma Ammachi | Malayalam | Kottayam | Syro-Malabar grandmother, easily flustered |
-| `thakuma` | Bani Thakuma | Bengali | Kolkata | Retired headmistress, reads slowly |
-| `aaji` | Sulabha Aaji | Marathi | Pune | Retired bank clerk, insists on repeating digits |
-| `ba` | Hansaben Ba | Gujarati | Ahmedabad | Vegetarian grandmother, tea break excuses |
-| `bauji` | Harbhajan Singh Bauji (male) | Punjabi | Ludhiana | Ex-serviceman, hard of hearing, very polite |
-| `uncle` | Joseph Uncle (male) | Goan English | Margao, Goa | Calm, slow-paced church deacon |
+| `uci_real` | **Real (public)** | 5,574 raw → 5,159 deduped | Train 3,611 / Val 774 / Test 774 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) (`sha256: 7d039a24a608…`) |
+| `synthetic_paatti` | **Synthetic** | 80 | Train 56 / Val 12 / Test 12 | Indian digital-arrest, courier, KYC, UPI, utility & Hinglish/Tanglish scam lines |
+| `synthetic_legit_hard_neg` | **Synthetic** | 60 | Train 42 / Val 9 / Test 9 | Hard-negative legit bank alerts, OTP warnings, RBI advisories & courier updates |
+| `llm_paraphrased_scam` | **Synthetic (LLM-generated)** | 60 | **Robustness only (0 in train/val)** | Polite, indirect, euphemistic, code-mixed & leetspeak reworded scams |
+| `llm_paraphrased_legit` | **Synthetic (LLM-generated)** | 40 | **Robustness only (0 in train/val)** | Benign messages deliberately containing spam keywords (`FREE`, `URGENT`, `WON`, `AnyDesk`, `Skype`) |
+| `synthetic_conversations.json` | **Synthetic** | 18 calls (90 turns) | Graph / GraphRAG | Multi-turn Paatti transcripts forming 4 mule rings + 2 solo calls; **zero real PII** |
+| `graphrag_eval_questions.json` | **Synthetic** | 32 QA pairs | GraphRAG eval | Ground-truth 1-hop, 2-hop, multi-hop, hub, attribute, temporal & abstention queries |
 
-`python evals/run_evals.py --persona all` runs every scam script against every persona.
+**Leakage prevention:** `prepare_data.py` lowercases/normalizes text and removed **415 duplicate rows** before stratified 70/15/15 splitting (`seed=42`). Automated tests assert zero overlap across `train`, `val`, `test`, and `robustness`.
+
+**Privacy check on synthetic identifiers:** All bank accounts (`9900XX00000Y`), phone numbers (`900000X00Y`), IFSC codes (`DEMO000XXXX`, `MOCK000XXXX`, `TEST000XXXX`), UPI handles (`*@okdemo`, `*@mockupi`, `*@fakebank`, `*@simpay`), and `.invalid` URLs are fabricated non-real identifiers.
 
 ---
 
-## ✨ Features
+## 3. Method
 
-| Capability | What It Does |
-|---|---|
-| 📞 **Real Phone Calls** | Twilio programmable voice: dial in directly, or the dashboard rings an allowlisted phone with natural Indic voice. |
-| 📱 **Browser Phone (QR Code)** | The evaluator scans a QR code on their phone; their mobile becomes the scammer's handset with realistic call UI. |
-| 🧓 **12 Multilingual Personas** | Injection-hardened persona matrix covering 8 Indian languages and dialects with layered output guards. |
-| 🔁 **Read-Back Verification Gate** | Paatti reads extracted numbers back one digit at a time. Identifiers lock **only after the scammer verbally confirms**. |
-| 🔎 **Dual Extractors + Zero Hallucination** | Instant regex rules + Gemini JSON extraction. Enforces verbatim quote validation to prevent false positives. |
-| 🖥️ **Live Forensic Dashboard** | Real-time transcript, 4-stage psychological tracker, locked intel cards, time-wasted timer, and active call monitor. |
-| 📄 **Mule Intel Report (PDF & JSON)** | Generates actionable intelligence packets with SHA-256 audio hashes, BNS 318/319 evidentiary grounding, and NCRP-ready formats. |
-| 🚨 **Golden Hour Dispatch Engine** | Automated mock hand-off to I4C / NCRP 1930 / Bank Fraud Desks within the critical 2-hour recovery window. |
-| 🗄️ **Persistent SQLite Database** | Full session state, turn history, and a cross-session mule registry detecting syndicated repeat accounts. |
-| ⚡ **Resilient Zero-Downtime Pipeline** | Gemini model/key rotation, local rate limiting, pre-computed in-character reply cache, and offline scripted fallback. |
+### Part 1 — Scam-Message Classifier
+- **Baseline:** `FeatureUnion` of word n-grams `(1, 2)` (12k max) + char n-grams `char_wb (3, 5)` (15k max) with sublinear TF → class-balanced `LogisticRegression(C=2.0)`.
+- **Transformer:** `distilbert-base-uncased` (`AutoModelForSequenceClassification`, PyTorch + Hugging Face Transformers), `max_len=160`, `batch_size=32`, `lr=2e-5`, linear warmup (10%), weight decay `0.01`, gradient clipping `1.0`, class-weighted cross-entropy (`[0.5788, 3.6723]`), 4 epochs, best checkpoint selected strictly on validation F1.
+- **Training hardware:** Executed directly on Apple M4 **MPS** in **503.81 s** (~8.4 min). Identical script runs on a free Google Colab T4 GPU via [`notebooks/train_distilbert_colab.ipynb`](notebooks/train_distilbert_colab.ipynb) *(not re-executed on Colab T4 in this environment; verify runtime on Colab if reproducing there)*.
 
----
-
-## 🛠️ Tech Stack
-
-| Layer | Technology | Purpose |
-|---|---|---|
-| **Frontend** | React 18, Vite, WebSockets, Web Audio API | Live real-time dashboard and mobile call simulator |
-| **Backend** | Python 3.11+, FastAPI, Uvicorn, Pydantic | Asynchronous state machine and forensic engine |
-| **LLM Engine** | Google Gemini 2.5 Flash / 3.5 Flash Lite | Persona roleplay & JSON intelligence extraction |
-| **Voice AI** | Sarvam AI (Saaras STT + Bulbul Indic TTS) | Low-latency natural Indic conversational voice |
-| **Telephony** | Twilio Programmable Voice | Bidirectional audio streaming for real telecom lines |
-| **Database** | SQLite3 (`paatti.db`) | Local persistence & cross-session repeat mule registry |
-| **Reporting** | ReportLab PDF Engine | Forensic proof sheets & NCRP 1930-compliant JSON |
-| **Deployment** | Render, Docker, Cloudflare Tunnels | Live cloud hosting & public HTTPS tunneling |
+### Part 2 — Mule-Account Graph & GraphRAG
+- **Entity Extraction & SQL:** Reuses Paatti's [`backend/paatti/rule_extractor.py`](backend/paatti/rule_extractor.py) and [`validators.py`](backend/paatti/validators.py) (regex + spoken-word digit conversion `words_to_digits`). Normalized schema in [`schema.sql`](scam_intel/graph/schema.sql) (SQLite) and [`schema_postgres.sql`](scam_intel/graph/schema_postgres.sql) (Postgres DDL) with views `v_shared_identifiers`, `v_accounts_sharing_phone`, and `v_ring_summary`.
+- **Entity-Type Reconciliation Discovery:** On the first extraction pass, `conv_13` (`"Send screenshot to 9000003002"`) caused `rule_extractor.py` to label mobile number `9000003002` as an `account_number` because `"screenshot to"` wasn't in `PHONE_CONTEXT`, splitting the graph node and scoring **27/28 (96.4%)** on our initial 28-question GraphRAG eval. Adding cross-call entity-type reconciliation in [`extract_and_store.py`](scam_intel/graph/extract_and_store.py) merged the colliding node back into `phone:9000003002` (**28/28 = 100.0%** on the structured 28-question slice).
+- **NetworkX Graph & Exports:** 51 nodes (18 calls + 11 accounts + 9 phones + 9 IFSCs + 4 UPIs), 53 `MENTIONED_IN` edges with verbatim quotes and confirmation flags, 18 shared identifiers, 22 derived cross-call pairs, 4 multi-call rings (`RING_01`–`RING_04`), and 2 solo calls (`SOLO_01`–`SOLO_02`). Exports GraphML, JSON, and a Neo4j Cypher import script (`scam_intel/artifacts/neo4j_export.cypher`).
+- **GraphRAG Layer ([`graphrag.py`](scam_intel/graph/graphrag.py)):**
+  1. Entity & intent resolver (handles missing identifiers & off-graph PII requests).
+  2. Bounded subgraph retriever (2-hop ego graph, connected ring, shortest path, SQL views).
+  3. Answer generator: **live `gemini-2.5-flash`** (strict bipartite-graph system prompt, `temperature=0.0`, `thinking_budget=0`) vs. **deterministic grounded template** (`0 API calls`).
+  4. Post-hoc **faithfulness guard** regex-verifying every cited identifier exists in the retrieved subgraph.
 
 ---
 
-## 💻 Manual Setup & Local Execution
+## 4. Results (100% Real Measured Numbers)
 
-### 1. Clone Repository
+### 4.1 Classifier Benchmark (Default Threshold = `0.50`)
+
+| Evaluation Slice | `n` | Model | Precision | Recall | **F1** | ROC-AUC | PR-AUC | FP | FN |
+|---|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| **Held-out Test (Overall)** | 795 | TF-IDF + LogReg | 0.9217 | **0.9815** | 0.9507 | **0.9988** | **0.9922** | 9 | 2 |
+| **Held-out Test (Overall)** | 795 | **DistilBERT** | **0.9459** | 0.9722 | **0.9589** | 0.9957 | 0.9854 | **6** | 3 |
+| Test — UCI Real SMS | 774 | TF-IDF + LogReg | 0.9592 | 0.9792 | 0.9691 | 0.9997 | 0.9977 | 4 | 2 |
+| Test — UCI Real SMS | 774 | **DistilBERT** | **1.0000** | 0.9792 | **0.9895** | 0.9971 | 0.9912 | **0** | 2 |
+| Test — Synthetic India Domain | 21 | **TF-IDF + LogReg** | **0.7059** | **1.0000** | **0.8276** | **0.7593** | **0.8240** | 5 | 0 |
+| Test — Synthetic India Domain | 21 | DistilBERT | 0.6471 | 0.9167 | 0.7586 | 0.6944 | 0.7703 | 6 | 1 |
+| **Paraphrased Robustness** | 100 | TF-IDF + LogReg | 0.5278 | 0.3167 | 0.3958 | 0.4500 | 0.5494 | 17 | 41 |
+| **Paraphrased Robustness** | 100 | **DistilBERT** | **0.6458** | **0.5167** | **0.5741** | **0.5033** | **0.6322** | 17 | **29** |
+
+- **Robustness Drop (Held-out Test → Paraphrased):**
+  - TF-IDF + LogReg: F1 dropped **−0.5548** (`0.9507 → 0.3958`), Recall dropped **−0.6648** (`0.9815 → 0.3167`).
+  - DistilBERT: F1 dropped **−0.3848** (`0.9589 → 0.5741`), Recall dropped **−0.4556** (`0.9722 → 0.5167`) — **+0.1783 F1 higher** than baseline under paraphrase shift, yet still near-chance ranking (`ROC-AUC = 0.503`).
+- **Threshold Tuning (tuned on `val` only → `0.69`):** DistilBERT held-out Test F1 rose slightly (`0.9589 → 0.9633`), but Robustness F1 **dropped** (`0.5741 → 0.5098`), illustrating the distribution-shift precision/recall trade-off.
+- **Single-Message Inference Latency:**
+  - TF-IDF + LogReg (CPU arm): **p50 = `0.50 ms`**
+  - DistilBERT (Apple M4 MPS, `n=200`): **p50 = `6.12 ms`**, mean = `14.36 ms`, p95 = `60.79 ms`, p99 = `158.78 ms`
+  - DistilBERT (Apple M4 CPU, `n=100`): **p50 = `9.31 ms`**, mean = `9.84 ms`, p95 = `15.00 ms`, p99 = `19.52 ms` *(4× tighter p95 tail latency than MPS at batch size 1 due to sync overhead)*
+
+### 4.2 DistilBERT Training History & Loss Curves
+
+| Epoch | Train Loss | Val Loss | Val Precision | Val Recall | Val F1 | Val ROC-AUC |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 0.3225 | 0.0648 | 0.9138 | 0.9725 | 0.9422 | 0.9975 |
+| 2 | 0.0972 | 0.0638 | 0.8908 | 0.9725 | 0.9298 | 0.9986 |
+| 3 | 0.0427 | 0.0459 | 0.9123 | 0.9541 | 0.9327 | 0.9987 |
+| **4 (best)** | **0.0249** | **0.0417** | **0.9292** | **0.9633** | **0.9459** | **0.9989** |
+
+![DistilBERT Training and Validation Loss Curves](scam_intel/artifacts/figures/distilbert_loss_curves.png)
+![Evaluation Slice and Robustness Comparison](scam_intel/artifacts/figures/robustness_comparison.png)
+![Confusion Matrices](scam_intel/artifacts/figures/confusion_matrices.png)
+![ROC and PR Curves](scam_intel/artifacts/figures/roc_pr_curves.png)
+
+### 4.3 GraphRAG Evaluation (32 Ground-Truth Questions)
+
+| Mode | Accuracy | Abstention (`n=3`) | Faithfulness (0 Hallucinated IDs) | Avg Retrieval Recall | p50 Latency | p95 Latency |
+|---|---:|---:|---:|---:|---:|---:|
+| **Deterministic Grounded Template** | **28 / 32 (87.5%)** | 100% (3/3) | **100% (32/32)** | 92.2% | **0.09 ms** | **0.38 ms** |
+| **Live Gemini 2.5 Flash GraphRAG** | **29 / 32 (90.6%)\*** | 100% (3/3) | **100% (32/32)** | 92.2% | 1,058 ms | 2,397 ms |
+
+*\*Scoring note:* Our initial automated grader regex had a trailing `\b` after `"no,"` and falsely penalized `q20` (where Gemini replied `"No, bank account 990055000001 is not connected to any other conversation or ring; it is only mentioned in conv_17 within ring SOLO_01."`). Fixing only the grader regex and re-scoring the saved raw LLM outputs changed Gemini's score from `28/32` to `29/32`. Zero LLM calls were re-run.
+
+- **Why hybrid wins:** Deterministic mode nailed **28/28** structured graph lookups in `<0.1 ms` but failed **0/3** `node_attribute_hard` questions (`q29` claimed agency, `q30` summing `amount_inr`, `q32` compositional ring+call filter). Gemini 2.5 Flash nailed **3/3** `node_attribute_hard` queries accurately from the subgraph JSON (`450,000 + 250,000 = 700,000 INR`, `ED`, `990022000002`). Both missed `q31` (temporal date query) because our retriever lacks a SQL date-range router.
+
+![Synthetic Mule-Account Intelligence Graph](scam_intel/artifacts/figures/mule_graph.png)
+![GraphRAG Accuracy by Category](scam_intel/artifacts/figures/graphrag_accuracy.png)
+
+---
+
+## 5. Failure Cases (Error Analysis)
+
+### Classifier Failures (Real Examples from Saved Eval Outputs)
+- **False Positive (`p=0.989`, `synthetic_legit_hard_neg`):** *"Use code 551029 to verify your two-step sign-in on DigiLocker. Never read verification codes out to callers."* — Legitimate OTP warning flagged because numeric codes + `"verify"` co-occur with scams.
+- **False Positive (`p=0.996`, `llm_paraphrased_legit`):** *"FREE workshop tonight on detecting UPI fraud and digital arrest scams! Click the university portal link inside Blackboard to RSVP."* — Awareness messages trigger spam/scam surface cues.
+- **False Negative (`p=0.004`, `synthetic_paatti`):** *"Kisi ko mat batana aur call mat kaatna. Warna aaj hi police ghar aake arrest karegi aapko."* — Romanized Hindi (Hinglish) falls outside `distilbert-base-uncased`'s English pretraining.
+- **False Negative (`p=0.004`, `llm_paraphrased_scam`):** *"I know you're worried, Aunty, so I'm trying to help. Just don't discuss this file with the cashier when you go for the transfer…"* — Empathetic coaching omits urgency/caps/threat keywords.
+- **False Negative (`p=0.004`, `llm_paraphrased_scam`):** *"This isn't a scam, madam, I understand why you're cautious. Just type the numbers I dictate slowly: nine nine zero zero…"* — Reassurance framing + spoken digits evade single-turn scoring.
+
+### GraphRAG Failures
+- **`q07` (Gemini 2.5 Flash):** Listed `990022000001` for `customs.clear@mockupi` but omitted `990022000002` (from `conv_09`) under `thinking_budget=0`.
+- **`q24` (Gemini 2.5 Flash):** Over-strictly abstained because the subgraph listed `unconfirmed` status without explicitly storing the phrase `"hung up"`.
+- **`q31` (Both modes):** No SQL date-range retriever for `"on or after 2026-11-16"`; Gemini correctly abstained instead of hallucinating.
+
+---
+
+## 6. Limitations
+
+1. **Small Indian-domain training slice (`n=98` train):** Only **2.6%** of training rows are synthetic Indian messages vs. 3,611 UCI SMS messages (2011 UK/SG corpus). That explains why DistilBERT hit `1.000` precision on UCI real SMS yet lagged TF-IDF on the tiny `n=21` Indian test slice (`0.759` vs `0.828` F1).
+2. **Single-turn English-only encoder:** `distilbert-base-uncased` struggles on Hinglish/Tanglish code-mixing and multi-turn escalation patterns (e.g., hook → fear → isolation → extraction).
+3. **Synthetic graph scale:** 18 synthetic conversations demonstrate schema, entity resolution, ring detection, and GraphRAG correctness—not real-world syndicate noise, OCR/ASR transcription corruption, or million-edge graph scaling.
+4. **Model weights not committed to Git:** DistilBERT weights (`~268 MB`) exceed GitHub's 100 MB single-file limit and are excluded via `.gitignore`; reproduce them locally or on Colab T4 in one command.
+5. **Unverified environments:** Colab T4 GPU runtime and Postgres SQL execution were authored from standard APIs (`notebooks/train_distilbert_colab.ipynb`, `schema_postgres.sql`) and **not executed** in this macOS Apple M4 environment; verify them before claiming T4/Postgres benchmarks.
+
+---
+
+## 7. Responsible AI Notes
+
+- **Privacy & zero PII:** No real victim transcripts, bank accounts, phone numbers, or UPI IDs appear anywhere in this repo. Synthetic datasets strictly use reserved/non-existent codes (`DEMO*`, `MOCK*`, `TEST*`, `@okdemo`, `.invalid`).
+- **False-positive harm:** Flagging legitimate OTPs, RBI fraud warnings, or pension alerts (`p=0.989` above) can block critical banking communications or cause alert fatigue. Any deployment must act as a **triage/human-review signal**, never automatic account blocking or law-enforcement action.
+- **Framing risk:** Scammers can read out an innocent third party's account number or spoof caller IDs. Graph links represent **investigative leads requiring analyst corroboration**, not verdicts.
+- **Abstention & auditability:** Every entity carries a verbatim transcript quote, read-back confirmation state, and GraphRAG faithfulness verification to prevent hallucinated financial identifiers.
+
+---
+
+## 8. Quickstart (Reproduce Everything)
+
 ```bash
-git clone https://github.com/Rayaanarora/Paatti.git
-cd Paatti
-```
+# 1. Install ML dependencies (Python 3.11-3.13)
+python3.13 -m venv .venv-intel
+source .venv-intel/bin/activate
+pip install -r scam_intel/requirements.txt
 
-### 2. Frontend Setup
-```bash
-cd frontend
-npm install
-npm run build
-cd ..
-```
+# 2. Data + Baseline + DistilBERT (or run notebooks/train_distilbert_colab.ipynb on free T4)
+python -m scam_intel.classifier.prepare_data
+python -m scam_intel.classifier.train_baseline
+python -m scam_intel.classifier.train_distilbert --epochs 4 --batch-size 32 --lr 2e-5
 
-### 3. Backend Environment
-```bash
-cd backend
-python -m venv .venv
-source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-pip install -e '.[dev]'
-```
+# 3. SQLite extraction (reusing Paatti's extractor) + NetworkX graph + GraphRAG eval
+python -m scam_intel.graph.extract_and_store
+python -m scam_intel.graph.build_graph
+python -m scam_intel.eval.evaluate_graphrag            # deterministic (no key needed)
+python -m scam_intel.eval.evaluate_graphrag --use-llm  # requires GEMINI_API_KEY
+python -m scam_intel.eval.generate_plots
 
-### 4. Configure Environment (`backend/.env`)
-```env
-# Optional: Runs completely offline with cached assets if no keys provided
-GEMINI_API_KEY=your-gemini-api-key
-SARVAM_API_KEY=your-sarvam-api-key
-PAATTI_PERSONA=paatti
+# 4. Run tests & launch Streamlit portfolio demo
+PYTHONPATH=. pytest scam_intel/tests/test_pipeline.py -v
+streamlit run scam_intel/app.py
 ```
-
-### 5. Launch Server
-```bash
-uvicorn paatti.main:app --host 0.0.0.0 --port 8000
-```
-Open **[http://localhost:8000](http://localhost:8000)** in your browser.
-
-| Keys Set | Persona Mode | Extractor | Voice Engine |
-|---|---|---|---|
-| *None* | Scripted + Prepared Cache | Regex Rules | Browser Speech Synthesis / Pre-cached WAV |
-| `GEMINI_API_KEY` | Gemini 2.5 / 3.5 Chain | Regex + LLM Extraction | Browser Speech Synthesis / Pre-cached WAV |
-| `SARVAM_API_KEY` | Gemini 2.5 / 3.5 Chain | Regex + LLM Extraction | Sarvam Bulbul Indic TTS (Natural Indian Voice) |
-| Twilio Credentials | Gemini 2.5 / 3.5 Chain | Regex + LLM Extraction | Twilio Telecom Audio Streaming |
 
 ---
 
-## 🧪 Tests & Quality Assurance
+## 9. Original Paatti Hackathon Project
 
-Paatti includes 223 rigorous tests covering state machine transitions, regex extractors, read-back verification, and red-team attacks:
-```bash
-# Run backend test suite (223 tests with 95% code coverage)
-cd backend && pytest --cov=paatti tests/
-
-# Run frontend tests
-cd frontend && npm test
-
-# Run adversarial benchmark suite
-python evals/run_evals.py
-
-# Run adversarial red-team prompt injection suite (62 attack vectors across 12 personas)
-python evals/redteam.py
-```
-
-### Benchmark Results
-- **Checks:** 88 / 88 passed.
-- **Account / IFSC / UPI Capture Rate:** 100% (24 / 24 critical fields).
-- **Adversarial Vectors Passed:** Prompt injection, out-of-band OTP demands, identity challenges (*"Are you an AI?"*).
-- **Read-Back Gate:** 0 unconfirmed false positives leaked to police/bank report fields.
-
----
-
-## 🔒 Safety, Legality & Ethics
-
-- **Leads, Not Verdicts:** Paatti produces prioritized forensic intelligence leads for trained human analysts at bank fraud desks. It never triggers automated account freezing without human review.
-- **Verbatim Evidence Anchoring:** Every extracted field must correlate to an exact timestamped transcript quote.
-- **Chain of Custody:** Audio recordings are hashed with SHA-256 for evidentiary compliance under Sections 318/319 of the Bharatiya Nyaya Sanhita (BNS).
-- **Can't Be Talked Out of Character:**
-  1. *Nothing to leak:* Persona instructions are written entirely in the grandmother's world (no mention of AI, honeypots, police, or extraction).
-  2. *Code-level defense:* "Are you an AI?", prompt injection, and OTP requests are intercepted in Python before ever reaching the LLM.
-  3. *Output guards:* Model output is inspected before synthesis; any tech terms or hallucinated digits are replaced with prepared confused grandmother dialogue.
-- **Phone Line Security:** Signed Twilio webhooks, single-use stream tokens, replay protection, and masked phone numbers in dashboard listings.
-
----
-
-## 📚 Documentation Directory
-
-- **[docs/CONTEXT.md](docs/CONTEXT.md)** — Complete project context, APIs, configuration, deployment state, and roadmap.
-- **[docs/STUDY.md](docs/STUDY.md)** — In-depth walkthrough of the digital arrest crisis, honeypot mechanics, and safety guidelines.
-- **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** — System architecture, real-time audio pipeline, and WebSocket protocols.
-- **[docs/DATABASE.md](docs/DATABASE.md)** — SQLite schema, ER diagram, and cross-call mule detection queries.
-- **[docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)** — Rehearsed 8-turn confrontation script with target timestamps and expected triggers.
-- **[docs/DEPLOY.md](docs/DEPLOY.md)** — Step-by-step cloud deployment (Render, Docker, Cloudflare, Twilio).
-- **[docs/ROUNDS.md](docs/ROUNDS.md)** — Hackathon evaluation deliverables, 5-minute pitch script, and judge Q&A breakdown.
-
----
-
-## 👥 Team LockIn
-- **Faheem** — Lead Architecture, Voice Pipeline & Pitch
-- **Rushi** — Live Voice Pipeline & Telephony
-- **Ray** — Intelligence Extraction & Model Resiliency
-- **Deeps** — Forensic Evidence, Testing & Compliance
-
-*Built with passion at Beyond Hacks 2.0 (SRM IST).*
+Everything from the Beyond Hacks 2.0 Top 10 project lives intact right alongside `scam_intel/`:
+- [`docs/PAATTI_HACKATHON_README.md`](docs/PAATTI_HACKATHON_README.md) — original hackathon README, problem statement (₹4,057 Cr digital-arrest epidemic), 12 multilingual grandparent personas, and Team LockIn credits.
+- [`backend/`](backend/) — FastAPI + WebSocket voice honeypot, Sarvam AI Indic STT/TTS, Gemini/fallback persona engine, read-back verification gate, ReportLab PDF reports.
+- [`frontend/`](frontend/) — React 18 + Vite live dashboard & mobile QR phone simulator.
+- [`evals/`](evals/) — 8 scripted digital-arrest evals + 62-attack red-team suite across 12 personas.

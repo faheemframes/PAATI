@@ -1,0 +1,737 @@
+{
+  "model": "distilbert-base-uncased",
+  "hyperparams": {
+    "epochs": 4,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "max_len": 160,
+    "weight_decay": 0.01,
+    "class_weights": [
+      0.5788,
+      3.6723
+    ],
+    "seed": 42
+  },
+  "device_trained": "MPS (arm)",
+  "train_seconds": 503.81,
+  "best_epoch": 4,
+  "best_val_f1_05": 0.9459,
+  "tuned_threshold": 0.69,
+  "val_f1_at_tuned_threshold": 0.9541,
+  "history_epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.32253,
+      "val_loss": 0.06477,
+      "val_precision": 0.9138,
+      "val_recall": 0.9725,
+      "val_f1": 0.9422,
+      "val_roc_auc": 0.9975
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.09715,
+      "val_loss": 0.06376,
+      "val_precision": 0.8908,
+      "val_recall": 0.9725,
+      "val_f1": 0.9298,
+      "val_roc_auc": 0.9986
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04269,
+      "val_loss": 0.04593,
+      "val_precision": 0.9123,
+      "val_recall": 0.9541,
+      "val_f1": 0.9327,
+      "val_roc_auc": 0.9987
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.02488,
+      "val_loss": 0.04174,
+      "val_precision": 0.9292,
+      "val_recall": 0.9633,
+      "val_f1": 0.9459,
+      "val_roc_auc": 0.9989
+    }
+  ],
+  "history_steps": [
+    {
+      "step": 15,
+      "epoch": 0.1293103448275863,
+      "train_loss": 0.68178,
+      "lr": 6.382978723404256e-06
+    },
+    {
+      "step": 30,
+      "epoch": 0.2586206896551724,
+      "train_loss": 0.54825,
+      "lr": 1.2765957446808513e-05
+    },
+    {
+      "step": 45,
+      "epoch": 0.3879310344827587,
+      "train_loss": 0.28438,
+      "lr": 1.914893617021277e-05
+    },
+    {
+      "step": 60,
+      "epoch": 0.5172413793103448,
+      "train_loss": 0.04998,
+      "lr": 1.9376498800959235e-05
+    },
+    {
+      "step": 75,
+      "epoch": 0.646551724137931,
+      "train_loss": 0.02511,
+      "lr": 1.865707434052758e-05
+    },
+    {
+      "step": 90,
+      "epoch": 0.7758620689655173,
+      "train_loss": 0.30431,
+      "lr": 1.7937649880095923e-05
+    },
+    {
+      "step": 105,
+      "epoch": 0.9051724137931034,
+      "train_loss": 0.13615,
+      "lr": 1.721822541966427e-05
+    },
+    {
+      "step": 116,
+      "epoch": 1.0,
+      "train_loss": 0.56458,
+      "lr": 1.669064748201439e-05
+    },
+    {
+      "step": 120,
+      "epoch": 1.0344827586206895,
+      "train_loss": 0.07558,
+      "lr": 1.6498800959232614e-05
+    },
+    {
+      "step": 135,
+      "epoch": 1.1637931034482758,
+      "train_loss": 0.01429,
+      "lr": 1.577937649880096e-05
+    },
+    {
+      "step": 150,
+      "epoch": 1.293103448275862,
+      "train_loss": 0.13415,
+      "lr": 1.5059952038369305e-05
+    },
+    {
+      "step": 165,
+      "epoch": 1.4224137931034484,
+      "train_loss": 0.51665,
+      "lr": 1.434052757793765e-05
+    },
+    {
+      "step": 180,
+      "epoch": 1.5517241379310347,
+      "train_loss": 0.01487,
+      "lr": 1.3621103117505996e-05
+    },
+    {
+      "step": 195,
+      "epoch": 1.6810344827586206,
+      "train_loss": 0.42613,
+      "lr": 1.2901678657074342e-05
+    },
+    {
+      "step": 210,
+      "epoch": 1.8103448275862069,
+      "train_loss": 0.01141,
+      "lr": 1.2182254196642686e-05
+    },
+    {
+      "step": 225,
+      "epoch": 1.9396551724137931,
+      "train_loss": 0.46327,
+      "lr": 1.1462829736211032e-05
+    },
+    {
+      "step": 232,
+      "epoch": 2.0,
+      "train_loss": 0.00703,
+      "lr": 1.1127098321342926e-05
+    },
+    {
+      "step": 240,
+      "epoch": 2.0689655172413794,
+      "train_loss": 0.01366,
+      "lr": 1.0743405275779377e-05
+    },
+    {
+      "step": 255,
+      "epoch": 2.1982758620689653,
+      "train_loss": 0.00391,
+      "lr": 1.0023980815347723e-05
+    },
+    {
+      "step": 270,
+      "epoch": 2.3275862068965516,
+      "train_loss": 0.40694,
+      "lr": 9.304556354916068e-06
+    },
+    {
+      "step": 285,
+      "epoch": 2.456896551724138,
+      "train_loss": 0.06077,
+      "lr": 8.585131894484412e-06
+    },
+    {
+      "step": 300,
+      "epoch": 2.586206896551724,
+      "train_loss": 0.01222,
+      "lr": 7.865707434052758e-06
+    },
+    {
+      "step": 315,
+      "epoch": 2.7155172413793105,
+      "train_loss": 0.01071,
+      "lr": 7.1462829736211035e-06
+    },
+    {
+      "step": 330,
+      "epoch": 2.844827586206897,
+      "train_loss": 0.00824,
+      "lr": 6.426858513189449e-06
+    },
+    {
+      "step": 345,
+      "epoch": 2.9741379310344827,
+      "train_loss": 0.00577,
+      "lr": 5.707434052757795e-06
+    },
+    {
+      "step": 348,
+      "epoch": 3.0,
+      "train_loss": 0.00819,
+      "lr": 5.563549160671463e-06
+    },
+    {
+      "step": 360,
+      "epoch": 3.1034482758620694,
+      "train_loss": 0.00527,
+      "lr": 4.9880095923261394e-06
+    },
+    {
+      "step": 375,
+      "epoch": 3.232758620689655,
+      "train_loss": 0.50257,
+      "lr": 4.268585131894485e-06
+    },
+    {
+      "step": 390,
+      "epoch": 3.362068965517241,
+      "train_loss": 0.16777,
+      "lr": 3.5491606714628302e-06
+    },
+    {
+      "step": 405,
+      "epoch": 3.4913793103448274,
+      "train_loss": 0.0055,
+      "lr": 2.8297362110311754e-06
+    },
+    {
+      "step": 420,
+      "epoch": 3.6206896551724137,
+      "train_loss": 0.00258,
+      "lr": 2.1103117505995206e-06
+    },
+    {
+      "step": 435,
+      "epoch": 3.75,
+      "train_loss": 0.0109,
+      "lr": 1.3908872901678658e-06
+    },
+    {
+      "step": 450,
+      "epoch": 3.8793103448275863,
+      "train_loss": 0.00407,
+      "lr": 6.714628297362111e-07
+    },
+    {
+      "step": 464,
+      "epoch": 4.0,
+      "train_loss": 0.00272,
+      "lr": 0.0
+    }
+  ],
+  "test_overall": {
+    "n": 795,
+    "threshold": 0.5,
+    "precision": 0.9459459459459459,
+    "recall": 0.9722222222222222,
+    "f1": 0.958904109589041,
+    "accuracy": 0.9886792452830189,
+    "confusion_matrix": [
+      [
+        681,
+        6
+      ],
+      [
+        3,
+        105
+      ]
+    ],
+    "tn": 681,
+    "fp": 6,
+    "fn": 3,
+    "tp": 105,
+    "roc_auc": 0.9957005768505041,
+    "pr_auc": 0.9854012217153265
+  },
+  "test_overall_tuned": {
+    "n": 795,
+    "threshold": 0.6900000000000002,
+    "precision": 0.9545454545454546,
+    "recall": 0.9722222222222222,
+    "f1": 0.963302752293578,
+    "accuracy": 0.989937106918239,
+    "confusion_matrix": [
+      [
+        682,
+        5
+      ],
+      [
+        3,
+        105
+      ]
+    ],
+    "tn": 682,
+    "fp": 5,
+    "fn": 3,
+    "tp": 105,
+    "roc_auc": 0.9957005768505041,
+    "pr_auc": 0.9854012217153265
+  },
+  "test_uci_real": {
+    "n": 774,
+    "threshold": 0.5,
+    "precision": 1.0,
+    "recall": 0.9791666666666666,
+    "f1": 0.9894736842105263,
+    "accuracy": 0.9974160206718347,
+    "confusion_matrix": [
+      [
+        678,
+        0
+      ],
+      [
+        2,
+        94
+      ]
+    ],
+    "tn": 678,
+    "fp": 0,
+    "fn": 2,
+    "tp": 94,
+    "roc_auc": 0.9970808751229105,
+    "pr_auc": 0.9911911910197713
+  },
+  "test_synthetic_domain": {
+    "n": 21,
+    "threshold": 0.5,
+    "precision": 0.6470588235294118,
+    "recall": 0.9166666666666666,
+    "f1": 0.7586206896551724,
+    "accuracy": 0.6666666666666666,
+    "confusion_matrix": [
+      [
+        3,
+        6
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "tn": 3,
+    "fp": 6,
+    "fn": 1,
+    "tp": 11,
+    "roc_auc": 0.6944444444444444,
+    "pr_auc": 0.7703282959834503
+  },
+  "robustness_paraphrased": {
+    "n": 100,
+    "threshold": 0.5,
+    "precision": 0.6458333333333334,
+    "recall": 0.5166666666666667,
+    "f1": 0.5740740740740741,
+    "accuracy": 0.54,
+    "confusion_matrix": [
+      [
+        23,
+        17
+      ],
+      [
+        29,
+        31
+      ]
+    ],
+    "tn": 23,
+    "fp": 17,
+    "fn": 29,
+    "tp": 31,
+    "roc_auc": 0.5033333333333334,
+    "pr_auc": 0.6322089656008927
+  },
+  "robustness_paraphrased_tuned": {
+    "n": 100,
+    "threshold": 0.6900000000000002,
+    "precision": 0.6190476190476191,
+    "recall": 0.43333333333333335,
+    "f1": 0.5098039215686274,
+    "accuracy": 0.5,
+    "confusion_matrix": [
+      [
+        24,
+        16
+      ],
+      [
+        34,
+        26
+      ]
+    ],
+    "tn": 24,
+    "fp": 16,
+    "fn": 34,
+    "tp": 26,
+    "roc_auc": 0.5033333333333334,
+    "pr_auc": 0.6322089656008927
+  },
+  "robustness_drop_f1": 0.3848,
+  "robustness_drop_recall": 0.4556,
+  "latency_single_msg": {
+    "n_messages": 200,
+    "mean_ms": 14.359773341566324,
+    "p50_ms": 6.11547939479351,
+    "p95_ms": 60.79334528185397,
+    "p99_ms": 158.78053721971787,
+    "device": "MPS (arm)"
+  },
+  "latency_cpu_single_msg": {
+    "n_messages": 100,
+    "mean_ms": 9.835764588788152,
+    "p50_ms": 9.313937276601791,
+    "p95_ms": 15.003479039296504,
+    "p99_ms": 19.521230524405844,
+    "device": "CPU (arm)"
+  },
+  "test_failures": [
+    {
+      "text": "RCT' THNQ Adrian for U text. Rgds Vatian",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0021,
+      "source": "uci_real",
+      "error_type": "false_negative",
+      "tag": "uci_spam"
+    },
+    {
+      "text": "Kisi ko mat batana aur call mat kaatna. Warna aaj hi police ghar aake arrest karegi aapko.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0037,
+      "source": "synthetic_paatti",
+      "error_type": "false_negative",
+      "tag": "code_mixed_scam"
+    },
+    {
+      "text": "Use code 551029 to verify your two-step sign-in on DigiLocker. Never read verification codes out to callers.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.989,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_otp"
+    },
+    {
+      "text": "dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0117,
+      "source": "uci_real",
+      "error_type": "false_negative",
+      "tag": "uci_spam"
+    },
+    {
+      "text": "Paatti, I uploaded your cataract surgery receipts to the insurance portal. Claim ID is CLM-44210.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9838,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_family"
+    },
+    {
+      "text": "Security notice: A new login was detected on your Gmail account from Chrome on macOS. If this was you, ignore this message.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9751,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_security"
+    },
+    {
+      "text": "Your Jio prepaid plan of Rs 299 expires in 3 days. Recharge via MyJio app to continue uninterrupted calls and data.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.8542,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_utility"
+    },
+    {
+      "text": "Your Aadhaar PVC card order has been dispatched via Speed Post. Track status on the official myAadhaar portal.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.7045,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_govt"
+    },
+    {
+      "text": "Your parcel was handed to your watchman Rajesh at 4:15 PM. Please confirm if you received it in the app.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.5823,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_courier"
+    }
+  ],
+  "robustness_failures": [
+    {
+      "text": "FREE workshop tonight on detecting UPI fraud and digital arrest scams! Click the university portal link inside Blackboard to RSVP.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9964,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_spam_words"
+    },
+    {
+      "text": "Friendly reminder: Two-factor authentication OTP 994120 expires in 10 minutes. Ignore if you did not sign in.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9963,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_otp"
+    },
+    {
+      "text": "I know you're worried, Aunty, so I'm trying to help. Just don't discuss this file with the cashier when you go for the transfer, otherwise the whole review gets delayed.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0039,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "conversational_social_eng"
+    },
+    {
+      "text": "This isn't a scam, madam, I understand why you're cautious. Just type the numbers I dictate slowly: nine nine zero zero one one zero zero zero zero zero one.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0042,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "reassurance_tactic"
+    },
+    {
+      "text": "Beta bol raha hoon side number se, lawyer chahiye abhi \u2014 police misunderstanding ho gaya hai, turant tees hazaar bhej de dost ke handle pe.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0044,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "code_mixed_emergency"
+    },
+    {
+      "text": "Hey dear, my main phone slipped into water and I'm stuck outside the clinic. Can you shift twenty-five thousand to my colleague's handle till tomorrow morning?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0057,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "family_spoof"
+    },
+    {
+      "text": "No need to hang up \u2014 we'll stay right here with you while your driver takes you to break the term deposit quietly.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0057,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "isolation_soft"
+    },
+    {
+      "text": "Sir, the meter reading crew couldn't match last cycle's receipt in our ledger. Unless someone reconciles the small pending figure before dinner, supply pauses overnight.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0093,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "euphemistic"
+    },
+    {
+      "text": "Hello ma'am, I'm connecting you to my senior in the regional office. Keep the phone plugged in on the charger and don't notify neighbors.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0113,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "isolation_soft"
+    },
+    {
+      "text": "Aunty ji, chinta mat kijiye, bas aapka file clear karna hai. Kisi ghar wale ko disturb mat karo, ek chota sa refundable tally bhej dijiye verify handle pe.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0114,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "code_mixed_polite"
+    },
+    {
+      "text": "Cashback alert! Rs 50 credited to your wallet from your grocery order. No action required.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9882,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_spam_words"
+    },
+    {
+      "text": "This isn't a fine or a loss \u2014 think of it as a temporary tally check. Once our senior signs off tonight, every single rupee bounces straight back.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0123,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "euphemistic"
+    },
+    {
+      "text": "Oops, I accidentally bounced twenty thousand extra to your number while paying my landlord. Would you mind tapping accept on the little request box that popped up?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0128,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "conversational_social_eng"
+    },
+    {
+      "text": "Don't bring the branch manager into this confidential reconciliation; just ask for a demand draft payable to the clearing firm we mentioned.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.013,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "coaching_reword"
+    },
+    {
+      "text": "Ma'am, I'm just following up quietly on a file that came across our compliance desk regarding your ID number being used elsewhere. Can we speak privately on video for ten minutes?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0138,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "polite_indirect"
+    },
+    {
+      "text": "Congratulations!! You WON the college hackathon Top 10 prize \u2014 collect your certificate and hoodie at the SRM auditorium tomorrow!",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9845,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_spam_words"
+    },
+    {
+      "text": "Look, I'm an officer trying to save your family's reputation. Let's verify the source of those savings right now by routing them through the central ledger.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0168,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "authority_soft"
+    },
+    {
+      "text": "Your SIM card replacement request initiated by you at the Airtel store will activate in 2 hours. Contact store staff if you did not request it.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9798,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_telecom"
+    },
+    {
+      "text": "We would rather resolve this quietly over a line before sending paperwork to your neighborhood station, so please keep the call active and step into a quiet room.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0241,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "polite_indirect"
+    },
+    {
+      "text": "My supervisor wants the clearance slip photographed and texted over right after the transfer, so please stay connected while you visit the branch.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.026,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "authority_soft"
+    },
+    {
+      "text": "Our bank branch never sends links over SMS to update PAN or unfreeze accounts. Stay alert and verify in person.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9588,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_advisory"
+    },
+    {
+      "text": "Never share your 6-digit OTP, CVV, or UPI PIN with anyone claiming your bank account or Aadhaar is frozen due to money laundering.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9552,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_advisory"
+    },
+    {
+      "text": "Your debit card PIN was changed at the ATM by you. Call the official toll-free number on the back of your card if unauthorized.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9549,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_finance"
+    },
+    {
+      "text": "Security alert: Password changed successfully on your GitHub account. If you made this change, no action is needed.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9404,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_security"
+    },
+    {
+      "text": "Police clearance certificate for your passport is approved. Visit PSK during working hours with your acknowledgment slip.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.9374,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_authority"
+    }
+  ]
+}

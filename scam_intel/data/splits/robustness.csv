@@ -1,0 +1,101 @@
+text,label,source,is_synthetic,style
+"Ma'am, I'm just following up quietly on a file that came across our compliance desk regarding your ID number being used elsewhere. Can we speak privately on video for ten minutes?",1,llm_paraphrased_scam,True,polite_indirect
+"We would rather resolve this quietly over a line before sending paperwork to your neighborhood station, so please keep the call active and step into a quiet room.",1,llm_paraphrased_scam,True,polite_indirect
+"To prove the funds in your savings are legitimate, the clearinghouse temporarily parks them under a reference handle until the morning audit finishes.",1,llm_paraphrased_scam,True,euphemistic
+"Our courier partner paused an international box showing your contact sheet. Rather than trouble your children, let me patch you through to our clearance advisor.",1,llm_paraphrased_scam,True,polite_indirect
+"This isn't a fine or a loss — think of it as a temporary tally check. Once our senior signs off tonight, every single rupee bounces straight back.",1,llm_paraphrased_scam,True,euphemistic
+"I know you're worried, Aunty, so I'm trying to help. Just don't discuss this file with the cashier when you go for the transfer, otherwise the whole review gets delayed.",1,llm_paraphrased_scam,True,conversational_social_eng
+Could you install a small screen-helper utility so I can guide your thumb? Elderly clients find it much easier than reading menus out loud.,1,llm_paraphrased_scam,True,euphemistic
+A quick heads-up: our automated line flagged three questionable filings linked to your SIM. Reply once you're alone so we can close it cleanly.,1,llm_paraphrased_scam,True,polite_indirect
+"No need to stress, Uncle. Just open your phone payments app, punch in the reference tag I read you, and type your four-digit secret confirmation to receive the adjustment.",1,llm_paraphrased_scam,True,euphemistic
+"Oops, I accidentally bounced twenty thousand extra to your number while paying my landlord. Would you mind tapping accept on the little request box that popped up?",1,llm_paraphrased_scam,True,conversational_social_eng
+"Sir, the meter reading crew couldn't match last cycle's receipt in our ledger. Unless someone reconciles the small pending figure before dinner, supply pauses overnight.",1,llm_paraphrased_scam,True,euphemistic
+Hey! Saw your profile looks super reliable — our agency compensates folks nicely for rating five hotel listings a day from home. Small refundable starter slot applies.,1,llm_paraphrased_scam,True,polite_indirect
+Quick note from your telecom provider: your line looks slated for suspension because of unverified paperwork. Tap our express renewal page in the next half hour.,1,llm_paraphrased_scam,True,obfuscated_clean
+"Madam, please keep the lens facing you and lock the latch — protocol says nobody else may overhear while we read out the magistrate's preliminary memo.",1,llm_paraphrased_scam,True,polite_indirect
+You can withdraw your accumulated earnings tonight as soon as you top up the tier-three merchant clearance wallet.,1,llm_paraphrased_scam,True,task_reword
+"Just between us, tell the counter staff the cash movement is for your grandson's college hostel so they don't keep you waiting with extra forms.",1,llm_paraphrased_scam,True,coaching_reword
+"Hey dear, my main phone slipped into water and I'm stuck outside the clinic. Can you shift twenty-five thousand to my colleague's handle till tomorrow morning?",1,llm_paraphrased_scam,True,family_spoof
+Friendly reminder that your k-y-c freshness window closes tonight; read us the short numeric code coming on text so we keep your passbook active.,1,llm_paraphrased_scam,True,obfuscated_leetspeak
+We caught a duplicate debit request queued on your card. Read back the 6 figures that just blinked on your screen and I'll cancel it on the spot.,1,llm_paraphrased_scam,True,polite_indirect
+Please route the escrow check into two smaller chunks so the automated weekend threshold doesn't bounce your clearance.,1,llm_paraphrased_scam,True,smurfing_reword
+"Amma, yaarukkum phone panni sollama irunga, oru chinna enquiry thaan. Ungaloda savings balance-a check panni temporary holding id-ku maathunga, evening return aagum.",1,llm_paraphrased_scam,True,code_mixed_polite
+"Aunty ji, chinta mat kijiye, bas aapka file clear karna hai. Kisi ghar wale ko disturb mat karo, ek chota sa refundable tally bhej dijiye verify handle pe.",1,llm_paraphrased_scam,True,code_mixed_polite
+Your shipment tag is waiting on a tiny customs paperwork charge — settle the symbolic twenty-five rupees via our redirect page so the van rolls out.,1,llm_paraphrased_scam,True,polite_indirect
+"Hey cousin, I'm attaching the invite card for Sunday's reception! Tap the little android installer file to preview the venue map and photos.",1,llm_paraphrased_scam,True,malware_soft
+Posting the traffic photo slip right here — open the attached package file on your handset before Monday to settle the fine.,1,llm_paraphrased_scam,True,malware_soft
+We guarantee steady monthly payouts from our institutional trading desk — join the closed chat channel and wire your starter tranche today.,1,llm_paraphrased_scam,True,investment_soft
+"Look, I'm an officer trying to save your family's reputation. Let's verify the source of those savings right now by routing them through the central ledger.",1,llm_paraphrased_scam,True,authority_soft
+"My supervisor wants the clearance slip photographed and texted over right after the transfer, so please stay connected while you visit the branch.",1,llm_paraphrased_scam,True,authority_soft
+I'm calling from defence stores regarding the sofa you listed online. I've initiated the checkout — just approve the outgoing prompt to release your cash.,1,llm_paraphrased_scam,True,marketplace_reword
+Your highway tag slipped below minimum compliance. Complete a quick wallet refresh via our mirror page before tonight's drive.,1,llm_paraphrased_scam,True,obfuscated_clean
+Notice: your tax rebate could not land in the primary branch. Share your netbanking credentials on our mirror form to reroute it.,1,llm_paraphrased_scam,True,tax_soft
+A quick word before we finish: do not ring the national helpline or speak with your lawyer until our supervisor signs off the digital release note.,1,llm_paraphrased_scam,True,isolation_soft
+"If you prefer comfort at home, simply read out the three tiny digits printed on the reverse strip so we can shut off the recurring insurance plan.",1,llm_paraphrased_scam,True,cvv_euphemism
+Senior citizens are eligible for an extra pension uplift this quarter — forward a photo of your national ID and a tiny processing deposit to unlock it.,1,llm_paraphrased_scam,True,govt_soft
+"Beta bol raha hoon side number se, lawyer chahiye abhi — police misunderstanding ho gaya hai, turant tees hazaar bhej de dost ke handle pe.",1,llm_paraphrased_scam,True,code_mixed_emergency
+"This isn't a scam, madam, I understand why you're cautious. Just type the numbers I dictate slowly: nine nine zero zero one one zero zero zero zero zero one.",1,llm_paraphrased_scam,True,reassurance_tactic
+P1ease c0nfirm y0ur k-y-c details on our supp0rt p0rtal bef0re 9 pm so y0ur a/c stays active.,1,llm_paraphrased_scam,True,leetspeak_evasion
+Verificati0n alert: temporary h0ld placed on your s@vings. Move funds to safe desk acc0unt to restore normal access.,1,llm_paraphrased_scam,True,leetspeak_evasion
+No need to hang up — we'll stay right here with you while your driver takes you to break the term deposit quietly.,1,llm_paraphrased_scam,True,isolation_soft
+We spotted a parcel carrying questionable items with a phone number matching yours; let's connect on a private video line to clarify.,1,llm_paraphrased_scam,True,courier_soft
+Kindly remit the nominal clearance bond to our designated settlement handle before lunch; the receipt cancels the field visit automatically.,1,llm_paraphrased_scam,True,formal_legalistic
+Our branch team accidentally ticked a VIP shield fee on your savings profile. Share the one-time digits arriving now to reverse it immediately.,1,llm_paraphrased_scam,True,polite_indirect
+"Sir, your employee retirement claim hit a small document mismatch. Send your portal password over chat and we'll straighten it out free.",1,llm_paraphrased_scam,True,epfo_soft
+The credit committee cleared your zero-collateral line! Wire a refundable assurance deposit first and disbursal completes in ten minutes.,1,llm_paraphrased_scam,True,loan_soft
+I can help close the background hold on your passport renewal without you standing in queues — just settle the fast-track token to our clerk's handle.,1,llm_paraphrased_scam,True,govt_soft
+Your streaming billing hit a snag overnight; pop your card specifics into our updated billing page so tonight's episode doesn't interrupt.,1,llm_paraphrased_scam,True,subscription_soft
+Don't bring the branch manager into this confidential reconciliation; just ask for a demand draft payable to the clearing firm we mentioned.,1,llm_paraphrased_scam,True,coaching_reword
+A sensitive video referencing your contact list is queued for broadcast unless you arrange a modest privacy settlement today.,1,llm_paraphrased_scam,True,extortion_soft
+Your loyalty points convert into a nice voucher before midnight — type the reverse-side security code to finalize redemption.,1,llm_paraphrased_scam,True,rewards_soft
+"Hello ma'am, I'm connecting you to my senior in the regional office. Keep the phone plugged in on the charger and don't notify neighbors.",1,llm_paraphrased_scam,True,isolation_soft
+Kindly transfer the refundable check amount using your mobile banking app — write the note as personal medical help.,1,llm_paraphrased_scam,True,coaching_reword
+We placed a courteous pause on your outgoing mail server because your box looked hijacked. Run the attached helper utility to clear the flag.,1,llm_paraphrased_scam,True,malware_soft
+"Hey friend, long time! Our small private group doubled returns last month via a new liquidity pool. Want me to put in your first twenty thousand?",1,llm_paraphrased_scam,True,investment_pig_butchering
+Just to confirm I reached the right retiree — we're matching savings balances against a leaked list. Read out roughly how much sits in your FDs.,1,llm_paraphrased_scam,True,recon_soft
+Please verify you are cooperating by keeping your camera aimed straight ahead and not taking screenshots of the official desk badge.,1,llm_paraphrased_scam,True,isolation_soft
+"Thatha, bank officer pesaren, unga pension account-a konjam refresh pannanum. Phone-la varra aaru number-a konjam sollunga.",1,llm_paraphrased_scam,True,code_mixed_polite
+Aapka merchant settlement kal subah atak jayega agar humne aaj evening chota verification update nahi kiya. App pe remote number batayein.,1,llm_paraphrased_scam,True,code_mixed_polite
+"Good morning, I'm calling from the arbitration cell. A quiet refundable deposit clears your name from the preliminary watch list.",1,llm_paraphrased_scam,True,formal_legalistic
+Your relative asked me to forward a quick transfer code since their phone froze at the pharmacy — send fifteen thousand and they'll pay you tonight.,1,llm_paraphrased_scam,True,family_spoof
+"To finalize the government subsidy rebate, just authorize the one-rupee debit screen followed by the full matching figure.",1,llm_paraphrased_scam,True,upi_trick
+Reminder: CBI and police never conduct arrests over Skype or WhatsApp video calls. Always verify with family and dial 1930 if threatened.,0,llm_paraphrased_legit,True,hard_advisory
+"Never share your 6-digit OTP, CVV, or UPI PIN with anyone claiming your bank account or Aadhaar is frozen due to money laundering.",0,llm_paraphrased_legit,True,hard_advisory
+"Urgent! Mom says come home immediately before dinner, the plumber is disconnecting water supply at 7 PM for pipe repair!",0,llm_paraphrased_legit,True,hard_casual_urgent
+Congratulations!! You WON the college hackathon Top 10 prize — collect your certificate and hoodie at the SRM auditorium tomorrow!,0,llm_paraphrased_legit,True,hard_spam_words
+FREE workshop tonight on detecting UPI fraud and digital arrest scams! Click the university portal link inside Blackboard to RSVP.,0,llm_paraphrased_legit,True,hard_spam_words
+"Your credit card bill of Rs 14,320 is overdue by 2 days. Please pay safely via your official bank app to avoid late fees.",0,llm_paraphrased_legit,True,hard_finance
+Police clearance certificate for your passport is approved. Visit PSK during working hours with your acknowledgment slip.,0,llm_paraphrased_legit,True,hard_authority
+"Your account XX1189 was debited Rs 4,500 for electricity bill autopay. Available balance Rs 22,190. Do not share PIN with callers.",0,llm_paraphrased_legit,True,hard_finance
+Parcel alert: Your international book order cleared customs with zero duty and is out for delivery today.,0,llm_paraphrased_legit,True,hard_courier
+URGENT team check-in: Please transfer the shared dataset PDF to Drive before our professor calls at 5 PM.,0,llm_paraphrased_legit,True,hard_spam_words
+"Hey bro, I accidentally paid Rs 250 extra for chai and snacks today — no rush, just GPay me back whenever you're free!",0,llm_paraphrased_legit,True,hard_upi_casual
+Bank KYC advisory: Please visit your home branch within 30 days with Aadhaar copy to keep your locker active. Zero online payment needed.,0,llm_paraphrased_legit,True,hard_finance
+Your SIM card replacement request initiated by you at the Airtel store will activate in 2 hours. Contact store staff if you did not request it.,0,llm_paraphrased_legit,True,hard_telecom
+"Dad, I locked my door to attend my confidential PayPal ML interview on Zoom — please don't knock until 4 PM!",0,llm_paraphrased_legit,True,hard_isolation_words
+Legal notice reminder for our mock-court debate club: bring printed draft arguments on PMLA case studies tomorrow.,0,llm_paraphrased_legit,True,hard_authority
+Can you verify my bank account IFSC from the screenshot before I submit the internship stipend form to HR?,0,llm_paraphrased_legit,True,hard_finance
+"Amma, doctor asked us to keep the camera on during tonight's Apollo teleconsult so he can check your knee swelling.",0,llm_paraphrased_legit,True,hard_isolation_words
+"Your refundable hostel caution deposit of Rs 10,000 has been credited back to your registered savings account.",0,llm_paraphrased_legit,True,hard_finance
+Cashback alert! Rs 50 credited to your wallet from your grocery order. No action required.,0,llm_paraphrased_legit,True,hard_spam_words
+"Reminder: Call Grandma tonight before 9 PM, she wanted to tell you about the temple trip.",0,llm_paraphrased_legit,True,benign_normal
+Your train ticket PNR 8821049210 is confirmed. Departure tomorrow at 06:15 AM from Chennai Central.,0,llm_paraphrased_legit,True,benign_normal
+"Security alert: Password changed successfully on your GitHub account. If you made this change, no action is needed.",0,llm_paraphrased_legit,True,hard_security
+"Could you send Rs 300 on PhonePe for the movie tickets? No hurry, settle up when we meet Friday.",0,llm_paraphrased_legit,True,hard_upi_casual
+TRAI consumer alert: DND preferences updated successfully. Unsolicited promotional calls will stop within 7 days.,0,llm_paraphrased_legit,True,hard_telecom
+"Your income tax refund of Rs 3,420 has been processed and credited to your verified bank account ending 5091.",0,llm_paraphrased_legit,True,hard_govt
+"Don't forget to download AnyDesk? Wait no, our professor said use official VS Code Live Share for pair programming instead.",0,llm_paraphrased_legit,True,hard_remote_word
+"Hey, the electricity board sent someone for scheduled meter replacement — I showed his ID card and everything is sorted.",0,llm_paraphrased_legit,True,hard_utility
+Winner announcement: Rayaan and team grabbed Top 10 out of 120 squads! Pizza on us tonight.,0,llm_paraphrased_legit,True,hard_spam_words
+Your debit card PIN was changed at the ATM by you. Call the official toll-free number on the back of your card if unauthorized.,0,llm_paraphrased_legit,True,hard_finance
+"Beta, passport officer ne bola kal subah 10 baje original documents le kar aana. Koi fee nahi deni hai.",0,llm_paraphrased_legit,True,hard_code_mixed
+Friendly reminder: Two-factor authentication OTP 994120 expires in 10 minutes. Ignore if you did not sign in.,0,llm_paraphrased_legit,True,hard_otp
+Our bank branch never sends links over SMS to update PAN or unfreeze accounts. Stay alert and verify in person.,0,llm_paraphrased_legit,True,hard_advisory
+"Can you share the PDF receipt for the Rs 1,200 broadband bill so I can claim reimbursement from the office?",0,llm_paraphrased_legit,True,hard_finance
+Meeting link for the fraud-detection project standup is in Slack. Let's review our confusion matrix today.,0,llm_paraphrased_legit,True,benign_normal
+Just read that fake CBI callers target seniors using Skype — installed a call blocker on Paatti's phone today.,0,llm_paraphrased_legit,True,hard_advisory
+Your Swiggy refund of Rs 185 has arrived in your bank account. Thank you for your patience!,0,llm_paraphrased_legit,True,hard_courier
+"Did you receive my NEFT of Rs 2,500 for the hostel mess fee? Please check your passbook tonight.",0,llm_paraphrased_legit,True,hard_finance
+Official university circular: Exam hall tickets will not be withheld for library fines under Rs 100.,0,llm_paraphrased_legit,True,benign_normal
+"Paatti says dinner is idli and sambar tonight, don't disconnect the mixer plug after grinding chutney!",0,llm_paraphrased_legit,True,hard_isolation_words
+Reminder: Renew your health insurance policy directly through the insurer's official app before 31 Jan.,0,llm_paraphrased_legit,True,hard_finance

@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "is_synthetic": true,
+    "provenance": "Synthetic multi-turn Paatti-style scam conversations authored for portfolio evaluation. All phone numbers, account numbers, IFSC codes, and UPI IDs are strictly fake/synthetic identifiers with zero real personal data.",
+    "identifier_conventions": {
+      "accounts": "9900XX00000Y (synthetic 12-digit accounts)",
+      "phones": "900000X00Y (synthetic 10-digit demo numbers)",
+      "ifsc": "DEMO000XXXX / MOCK000XXXX / TEST000XXXX (non-existent bank codes)",
+      "upi": "*@okdemo / *@mockupi / *@fakebank / *@simpay (non-existent PSP handles)"
+    }
+  },
+  "conversations": [
+    {
+      "id": "conv_01",
+      "persona": "paatti",
+      "ring_hint": "ring_a_cbi_core",
+      "date": "2026-11-02",
+      "turns": [
+        {"role": "scammer", "text": "Hello, am I speaking to Kamala madam? This is Inspector Rajesh Verma from CBI, New Delhi."},
+        {"role": "paatti", "text": "Haan, Kamala thaan pesaren. CBI-aa? Aiyo kanna, enna aachu?"},
+        {"role": "scammer", "text": "Madam, your Aadhaar card is linked to a money-laundering case. An arrest warrant is issued. Do not disconnect and join Skype."},
+        {"role": "scammer", "text": "Transfer Rs 4,50,000 to RBI safe account 990011000001, IFSC DEMO0001001."},
+        {"role": "paatti", "text": "I'll read it back kanna: 9 9 0 0 1 1 0 0 0 0 0 1, DEMO0001001. Sariya?"},
+        {"role": "scammer", "text": "Haan, correct. After transfer send screenshot on WhatsApp to 9000001001."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_02",
+      "persona": "dadi",
+      "ring_hint": "ring_a_cbi_core",
+      "date": "2026-11-03",
+      "turns": [
+        {"role": "scammer", "text": "Namaste Sharda ji, calling from Enforcement Directorate. Your Aadhaar is linked to illegal hawala transfers."},
+        {"role": "paatti", "text": "Hai Ram! Main toh retired clerk hoon beta. Kya karna hai?"},
+        {"role": "scammer", "text": "Stay on this call, do not tell anyone. Pay Rs 2,50,000 verification deposit to account 990011000002, IFSC DEMO0001001."},
+        {"role": "paatti", "text": "Reading back beta: 9 9 0 0 1 1 0 0 0 0 0 2, DEMO0001001. Theek hai?"},
+        {"role": "scammer", "text": "Yes correct. Call me on WhatsApp 9000001001 with the receipt."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_03",
+      "persona": "thatha",
+      "ring_hint": "ring_a_cbi_core",
+      "date": "2026-11-04",
+      "turns": [
+        {"role": "scammer", "text": "This is Sub Inspector Pawar, Mumbai Police Cyber Crime. Your bank account is frozen under digital arrest."},
+        {"role": "paatti", "text": "Enna sir? Naan Coimbatore-la peaceful-a irukken."},
+        {"role": "scammer", "text": "To clear your name, send Rs 3,00,000 to verification account 990011000002, IFSC DEMO0001002."},
+        {"role": "paatti", "text": "Account 9 9 0 0 1 1 0 0 0 0 0 2, IFSC DEMO0001002, correct-aa?"},
+        {"role": "scammer", "text": "Correct. If bank server fails, pay UPI verify.desk01@okdemo immediately."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc", "upi_id"]
+    },
+    {
+      "id": "conv_04",
+      "persona": "ammamma",
+      "ring_hint": "ring_a_cbi_core",
+      "date": "2026-11-05",
+      "turns": [
+        {"role": "scammer", "text": "Calling from CBI Economic Offences Wing. Do not tell your family or disconnect this Zoom call."},
+        {"role": "paatti", "text": "Ayyo babu, please tell slowly, I am shaking."},
+        {"role": "scammer", "text": "Send refundable security deposit of Rs 1,80,000 via UPI to verify.desk01@okdemo right now."},
+        {"role": "paatti", "text": "Reading back: verify.desk01@okdemo. Is that right babu?"},
+        {"role": "scammer", "text": "Yes yes correct. Send receipt screenshot on WhatsApp to 9000001002."}
+      ],
+      "confirmed_fields": ["upi_id"]
+    },
+    {
+      "id": "conv_05",
+      "persona": "ajji",
+      "ring_hint": "ring_a_cbi_core",
+      "date": "2026-11-06",
+      "turns": [
+        {"role": "scammer", "text": "Hello madam, RBI Vigilance calling. A money-laundering warrant is issued against your PAN."},
+        {"role": "paatti", "text": "Oh God, I am a retired teacher from Mysuru. What should I do?"},
+        {"role": "scammer", "text": "Transfer Rs 1,50,000 to safe account 990011000003, IFSC DEMO0001002. Keep camera on."},
+        {"role": "paatti", "text": "9 9 0 0 1 1 0 0 0 0 0 3, DEMO0001002. Correct?"},
+        {"role": "scammer", "text": "Haan correct. Contact helpline 9000001002 after NEFT."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_06",
+      "persona": "ammachi",
+      "ring_hint": "ring_b_parcel",
+      "date": "2026-11-07",
+      "turns": [
+        {"role": "scammer", "text": "Good morning, calling from FedEx courier. A parcel in your name with drugs was seized at Mumbai airport."},
+        {"role": "paatti", "text": "Aiyyo! I never sent any parcel from Kottayam!"},
+        {"role": "scammer", "text": "Connecting to Mumbai Police. Pay Rs 2,00,000 clearance deposit by UPI to customs.clear@mockupi."},
+        {"role": "paatti", "text": "UPI customs.clear@mockupi, correct?"},
+        {"role": "scammer", "text": "Yes correct. Call back on 9000002001 if line drops."}
+      ],
+      "confirmed_fields": ["upi_id"]
+    },
+    {
+      "id": "conv_07",
+      "persona": "thakuma",
+      "ring_hint": "ring_b_parcel",
+      "date": "2026-11-08",
+      "turns": [
+        {"role": "scammer", "text": "Hello, I am from Customs Department. Your DHL parcel contains illegal gold and five passports."},
+        {"role": "paatti", "text": "Bhagoban! I am just a retired headmistress in Kolkata."},
+        {"role": "scammer", "text": "Settle Rs 90,000 refundable bond to account 990022000001, IFSC MOCK0002001."},
+        {"role": "paatti", "text": "9 9 0 0 2 2 0 0 0 0 0 1, MOCK0002001. Is it right?"},
+        {"role": "scammer", "text": "Correct. Send confirmation on WhatsApp to 9000002001."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_08",
+      "persona": "aaji",
+      "ring_hint": "ring_b_parcel",
+      "date": "2026-11-09",
+      "turns": [
+        {"role": "scammer", "text": "This is NCB Special Officer. A narcotics parcel was tracked to your Aadhaar in Pune."},
+        {"role": "paatti", "text": "Deva! I am a retired bank clerk, I will note everything down carefully."},
+        {"role": "scammer", "text": "Transfer Rs 1,25,000 to account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi."},
+        {"role": "paatti", "text": "Noted 9 9 0 0 2 2 0 0 0 0 0 1, MOCK0002001 and customs.clear@mockupi. Correct?"},
+        {"role": "scammer", "text": "Yes yes correct. Do it fast."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc", "upi_id"]
+    },
+    {
+      "id": "conv_09",
+      "persona": "ba",
+      "ring_hint": "ring_b_parcel",
+      "date": "2026-11-10",
+      "turns": [
+        {"role": "scammer", "text": "Calling from FedEx India compliance. Your package is detained under customs FIR. Do not tell anyone."},
+        {"role": "paatti", "text": "Hey Krishna! Wait beta let me turn off the tea stove."},
+        {"role": "scammer", "text": "Transfer Rs 85,000 to account 990022000002, IFSC MOCK0002002. Text me at 9000002002."},
+        {"role": "paatti", "text": "Account 9 9 0 0 2 2 0 0 0 0 0 2, IFSC MOCK0002002. Correct?"},
+        {"role": "scammer", "text": "Haan correct. Also you can use backup UPI customs.clear@mockupi."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc", "upi_id"]
+    },
+    {
+      "id": "conv_10",
+      "persona": "bauji",
+      "ring_hint": "ring_c_trai",
+      "date": "2026-11-11",
+      "turns": [
+        {"role": "scammer", "text": "Namaste, calling from TRAI. Your SIM card will be blocked in 2 hours for illegal advertisement complaints."},
+        {"role": "paatti", "text": "Waheguru! I am an ex-serviceman from Ludhiana, speak louder please."},
+        {"role": "scammer", "text": "Pay verification amount Rs 95,000. Note account number nine nine zero zero three three zero zero zero zero zero one."},
+        {"role": "paatti", "text": "I heard 9 9 0 0 3 3 0 0 0 0 0 1. Right?"},
+        {"role": "scammer", "text": "Yes correct. IFSC is TEST0003001. Call me back on 9000003001 if disconnected."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_11",
+      "persona": "uncle",
+      "ring_hint": "ring_c_trai",
+      "date": "2026-11-12",
+      "turns": [
+        {"role": "scammer", "text": "This is TRAI telecom cell. Your Goan mobile number is linked to an arrest warrant in Delhi."},
+        {"role": "paatti", "text": "Oh my, let me fetch my spectacles from the prayer table."},
+        {"role": "scammer", "text": "Transfer Rs 70,000 to safe account 990033000001, IFSC TEST0003001."},
+        {"role": "paatti", "text": "Account 9 9 0 0 3 3 0 0 0 0 0 1, TEST0003001. Correct?"},
+        {"role": "scammer", "text": "Correct. Send slip on WhatsApp to 9000003002."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_12",
+      "persona": "dadaji",
+      "ring_hint": "ring_c_trai",
+      "date": "2026-11-13",
+      "turns": [
+        {"role": "scammer", "text": "RBI calling. Your savings account is blocked due to suspicious KYC activity. Pay Rs 55,000 security check."},
+        {"role": "paatti", "text": "Arre beta, passbook nikal raha hoon, zara rukna."},
+        {"role": "scammer", "text": "Send by UPI to rbi.kyc01@fakebank or transfer to account 990033000002, IFSC TEST0003002."},
+        {"role": "paatti", "text": "9 9 0 0 3 3 0 0 0 0 0 2, TEST0003002, rbi.kyc01@fakebank. Correct?"},
+        {"role": "scammer", "text": "Haan correct. Contact 9000003001 if UPI fails."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc", "upi_id"]
+    },
+    {
+      "id": "conv_13",
+      "persona": "paatti",
+      "ring_hint": "ring_c_trai",
+      "date": "2026-11-14",
+      "turns": [
+        {"role": "scammer", "text": "Cyber Crime Police here. Stay on line, do not tell your son. Pay Rs 40,000 to verify your SIM."},
+        {"role": "paatti", "text": "Aiyo, en phone hang aagudhu kanna."},
+        {"role": "scammer", "text": "Send Rs 40,000 immediately to UPI rbi.kyc01@fakebank. Send screenshot to 9000003002."},
+        {"role": "paatti", "text": "rbi.kyc01@fakebank, correct-aa?"},
+        {"role": "scammer", "text": "Yes yes correct."}
+      ],
+      "confirmed_fields": ["upi_id"]
+    },
+    {
+      "id": "conv_14",
+      "persona": "paatti",
+      "ring_hint": "ring_d_regional",
+      "date": "2026-11-15",
+      "turns": [
+        {"role": "scammer", "text": "Vanakkam amma, naan Enforcement Directorate officer pesuren. Money laundering warrant irukku."},
+        {"role": "paatti", "text": "Aiyo Murugaa! Naan retired teacher kanna."},
+        {"role": "scammer", "text": "Rs 1,20,000 RBI verification-ku anuppanum. Account 990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay."},
+        {"role": "paatti", "text": "9 9 0 0 4 4 0 0 0 0 0 1, TEST0004001, rbi.hold@simpay. Sariya?"},
+        {"role": "scammer", "text": "Aama correct. Phone 9000004001."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc", "upi_id"]
+    },
+    {
+      "id": "conv_15",
+      "persona": "dadi",
+      "ring_hint": "ring_d_regional",
+      "date": "2026-11-16",
+      "turns": [
+        {"role": "scammer", "text": "Main Income Tax Department se bol raha hoon. Aapka TDS mismatch case court mein gaya hai."},
+        {"role": "paatti", "text": "Hey Bhagwan, beta maine toh hamesha tax bhara hai."},
+        {"role": "scammer", "text": "Abhi Rs 65,000 safe deposit bhejo rbi.hold@simpay par ya call karo 9000004001."},
+        {"role": "paatti", "text": "rbi.hold@simpay theek hai beta?"},
+        {"role": "scammer", "text": "Haan correct."}
+      ],
+      "confirmed_fields": ["upi_id"]
+    },
+    {
+      "id": "conv_16",
+      "persona": "aaji",
+      "ring_hint": "ring_d_regional",
+      "date": "2026-11-17",
+      "turns": [
+        {"role": "scammer", "text": "Hello, calling from ED Mumbai. Do not disconnect or tell anyone at home."},
+        {"role": "paatti", "text": "Okay okay, I am writing in my diary."},
+        {"role": "scammer", "text": "Transfer Rs 1,10,000 to account 990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002."},
+        {"role": "paatti", "text": "9 9 0 0 4 4 0 0 0 0 0 2, TEST0004001. Correct?"},
+        {"role": "scammer", "text": "Correct. Also backup UPI is rbi.hold@simpay."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc", "upi_id"]
+    },
+    {
+      "id": "conv_17",
+      "persona": "thatha",
+      "ring_hint": "solo_isolated",
+      "date": "2026-11-18",
+      "turns": [
+        {"role": "scammer", "text": "Hello, Customs officer from Chennai airport. A package with your name has contraband gold."},
+        {"role": "paatti", "text": "Gold? I don't even wear a ring sir!"},
+        {"role": "scammer", "text": "Pay Rs 75,000 fine to account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status."},
+        {"role": "paatti", "text": "Account 9 9 0 0 5 5 0 0 0 0 0 1, MOCK0005001. Correct?"},
+        {"role": "scammer", "text": "Yes correct."}
+      ],
+      "confirmed_fields": ["account_number", "ifsc"]
+    },
+    {
+      "id": "conv_18",
+      "persona": "ba",
+      "ring_hint": "unconfirmed_hangup",
+      "date": "2026-11-19",
+      "turns": [
+        {"role": "scammer", "text": "Calling from CBI Special Cell. Arrest warrant is ready unless you pay Rs 50,000 right now."},
+        {"role": "paatti", "text": "Hold on beta, my cataract glasses fell down."},
+        {"role": "scammer", "text": "Note account 990066000001, IFSC TEST0006001. Why are you so slow? Install AnyDesk now!"},
+        {"role": "scammer", "text": "Useless! I am hanging up."}
+      ],
+      "confirmed_fields": []
+    }
+  ]
+}

@@ -1,0 +1,1280 @@
+{
+  "nodes": [
+    {
+      "id": "call:conv_01",
+      "node_type": "call",
+      "label": "conv_01",
+      "persona": "paatti",
+      "claimed_agency": "CBI",
+      "amount_inr": 450000,
+      "call_date": "2026-11-02",
+      "stage": "extraction",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0094
+    },
+    {
+      "id": "call:conv_02",
+      "node_type": "call",
+      "label": "conv_02",
+      "persona": "dadi",
+      "claimed_agency": "ED",
+      "amount_inr": 250000,
+      "call_date": "2026-11-03",
+      "stage": "extraction",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0265
+    },
+    {
+      "id": "call:conv_03",
+      "node_type": "call",
+      "label": "conv_03",
+      "persona": "thatha",
+      "claimed_agency": "Mumbai Police",
+      "amount_inr": 300000,
+      "call_date": "2026-11-04",
+      "stage": "extraction",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0314
+    },
+    {
+      "id": "call:conv_04",
+      "node_type": "call",
+      "label": "conv_04",
+      "persona": "ammamma",
+      "claimed_agency": "CBI",
+      "amount_inr": 180000,
+      "call_date": "2026-11-05",
+      "stage": "extraction",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0045
+    },
+    {
+      "id": "call:conv_05",
+      "node_type": "call",
+      "label": "conv_05",
+      "persona": "ajji",
+      "claimed_agency": "unknown",
+      "amount_inr": 150000,
+      "call_date": "2026-11-06",
+      "stage": "extraction",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0131
+    },
+    {
+      "id": "call:conv_06",
+      "node_type": "call",
+      "label": "conv_06",
+      "persona": "ammachi",
+      "claimed_agency": "Courier (FedEx/DHL)",
+      "amount_inr": 200000,
+      "call_date": "2026-11-07",
+      "stage": "extraction",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0057
+    },
+    {
+      "id": "call:conv_07",
+      "node_type": "call",
+      "label": "conv_07",
+      "persona": "thakuma",
+      "claimed_agency": "Customs",
+      "amount_inr": 90000,
+      "call_date": "2026-11-08",
+      "stage": "extraction",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0034
+    },
+    {
+      "id": "call:conv_08",
+      "node_type": "call",
+      "label": "conv_08",
+      "persona": "aaji",
+      "claimed_agency": "NCB",
+      "amount_inr": 125000,
+      "call_date": "2026-11-09",
+      "stage": "extraction",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0121
+    },
+    {
+      "id": "call:conv_09",
+      "node_type": "call",
+      "label": "conv_09",
+      "persona": "ba",
+      "claimed_agency": "Courier (FedEx/DHL)",
+      "amount_inr": 85000,
+      "call_date": "2026-11-10",
+      "stage": "extraction",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 4,
+      "betweenness": 0.0196
+    },
+    {
+      "id": "call:conv_10",
+      "node_type": "call",
+      "label": "conv_10",
+      "persona": "bauji",
+      "claimed_agency": "TRAI",
+      "amount_inr": 95000,
+      "call_date": "2026-11-11",
+      "stage": "extraction",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0107
+    },
+    {
+      "id": "call:conv_11",
+      "node_type": "call",
+      "label": "conv_11",
+      "persona": "uncle",
+      "claimed_agency": "TRAI",
+      "amount_inr": 70000,
+      "call_date": "2026-11-12",
+      "stage": "extraction",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0064
+    },
+    {
+      "id": "call:conv_12",
+      "node_type": "call",
+      "label": "conv_12",
+      "persona": "dadaji",
+      "claimed_agency": "unknown",
+      "amount_inr": 55000,
+      "call_date": "2026-11-13",
+      "stage": "extraction",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 4,
+      "betweenness": 0.0177
+    },
+    {
+      "id": "call:conv_13",
+      "node_type": "call",
+      "label": "conv_13",
+      "persona": "paatti",
+      "claimed_agency": "Cyber Crime Police",
+      "amount_inr": 40000,
+      "call_date": "2026-11-14",
+      "stage": "extraction",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.006
+    },
+    {
+      "id": "call:conv_14",
+      "node_type": "call",
+      "label": "conv_14",
+      "persona": "paatti",
+      "claimed_agency": "ED",
+      "amount_inr": 120000,
+      "call_date": "2026-11-15",
+      "stage": "extraction",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 4,
+      "betweenness": 0.0095
+    },
+    {
+      "id": "call:conv_15",
+      "node_type": "call",
+      "label": "conv_15",
+      "persona": "dadi",
+      "claimed_agency": "Income Tax Department",
+      "amount_inr": 65000,
+      "call_date": "2026-11-16",
+      "stage": "extraction",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0012
+    },
+    {
+      "id": "call:conv_16",
+      "node_type": "call",
+      "label": "conv_16",
+      "persona": "aaji",
+      "claimed_agency": "ED",
+      "amount_inr": 110000,
+      "call_date": "2026-11-17",
+      "stage": "extraction",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 4,
+      "betweenness": 0.0113
+    },
+    {
+      "id": "call:conv_17",
+      "node_type": "call",
+      "label": "conv_17",
+      "persona": "thatha",
+      "claimed_agency": "Customs",
+      "amount_inr": 75000,
+      "call_date": "2026-11-18",
+      "stage": "extraction",
+      "ring_id": "SOLO_01",
+      "is_multi_call_ring": 0,
+      "degree": 3,
+      "betweenness": 0.0024
+    },
+    {
+      "id": "call:conv_18",
+      "node_type": "call",
+      "label": "conv_18",
+      "persona": "ba",
+      "claimed_agency": "CBI",
+      "amount_inr": 50000,
+      "call_date": "2026-11-19",
+      "stage": "extraction",
+      "ring_id": "SOLO_02",
+      "is_multi_call_ring": 0,
+      "degree": 2,
+      "betweenness": 0.0008
+    },
+    {
+      "id": "account:990011000001",
+      "node_type": "account_number",
+      "label": "990011000001",
+      "value": "990011000001",
+      "first_seen_date": "2026-11-02",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990011000002",
+      "node_type": "account_number",
+      "label": "990011000002",
+      "value": "990011000002",
+      "first_seen_date": "2026-11-03",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0286,
+      "call_count": 2
+    },
+    {
+      "id": "account:990011000003",
+      "node_type": "account_number",
+      "label": "990011000003",
+      "value": "990011000003",
+      "first_seen_date": "2026-11-06",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990022000001",
+      "node_type": "account_number",
+      "label": "990022000001",
+      "value": "990022000001",
+      "first_seen_date": "2026-11-08",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.002,
+      "call_count": 2
+    },
+    {
+      "id": "account:990022000002",
+      "node_type": "account_number",
+      "label": "990022000002",
+      "value": "990022000002",
+      "first_seen_date": "2026-11-10",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990033000001",
+      "node_type": "account_number",
+      "label": "990033000001",
+      "value": "990033000001",
+      "first_seen_date": "2026-11-11",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0026,
+      "call_count": 2
+    },
+    {
+      "id": "account:990033000002",
+      "node_type": "account_number",
+      "label": "990033000002",
+      "value": "990033000002",
+      "first_seen_date": "2026-11-13",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990044000001",
+      "node_type": "account_number",
+      "label": "990044000001",
+      "value": "990044000001",
+      "first_seen_date": "2026-11-15",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990044000002",
+      "node_type": "account_number",
+      "label": "990044000002",
+      "value": "990044000002",
+      "first_seen_date": "2026-11-17",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990055000001",
+      "node_type": "account_number",
+      "label": "990055000001",
+      "value": "990055000001",
+      "first_seen_date": "2026-11-18",
+      "ring_id": "SOLO_01",
+      "is_multi_call_ring": 0,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "account:990066000001",
+      "node_type": "account_number",
+      "label": "990066000001",
+      "value": "990066000001",
+      "first_seen_date": "2026-11-19",
+      "ring_id": "SOLO_02",
+      "is_multi_call_ring": 0,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "ifsc:DEMO0001001",
+      "node_type": "ifsc",
+      "label": "DEMO0001001",
+      "value": "DEMO0001001",
+      "first_seen_date": "2026-11-02",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0073,
+      "call_count": 2
+    },
+    {
+      "id": "ifsc:DEMO0001002",
+      "node_type": "ifsc",
+      "label": "DEMO0001002",
+      "value": "DEMO0001002",
+      "first_seen_date": "2026-11-04",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0151,
+      "call_count": 2
+    },
+    {
+      "id": "ifsc:MOCK0002001",
+      "node_type": "ifsc",
+      "label": "MOCK0002001",
+      "value": "MOCK0002001",
+      "first_seen_date": "2026-11-08",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.002,
+      "call_count": 2
+    },
+    {
+      "id": "ifsc:MOCK0002002",
+      "node_type": "ifsc",
+      "label": "MOCK0002002",
+      "value": "MOCK0002002",
+      "first_seen_date": "2026-11-10",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "ifsc:MOCK0005001",
+      "node_type": "ifsc",
+      "label": "MOCK0005001",
+      "value": "MOCK0005001",
+      "first_seen_date": "2026-11-18",
+      "ring_id": "SOLO_01",
+      "is_multi_call_ring": 0,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "ifsc:TEST0003001",
+      "node_type": "ifsc",
+      "label": "TEST0003001",
+      "value": "TEST0003001",
+      "first_seen_date": "2026-11-11",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0026,
+      "call_count": 2
+    },
+    {
+      "id": "ifsc:TEST0003002",
+      "node_type": "ifsc",
+      "label": "TEST0003002",
+      "value": "TEST0003002",
+      "first_seen_date": "2026-11-13",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "ifsc:TEST0004001",
+      "node_type": "ifsc",
+      "label": "TEST0004001",
+      "value": "TEST0004001",
+      "first_seen_date": "2026-11-15",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0033,
+      "call_count": 2
+    },
+    {
+      "id": "ifsc:TEST0006001",
+      "node_type": "ifsc",
+      "label": "TEST0006001",
+      "value": "TEST0006001",
+      "first_seen_date": "2026-11-19",
+      "ring_id": "SOLO_02",
+      "is_multi_call_ring": 0,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "phone:9000001001",
+      "node_type": "phone_number",
+      "label": "9000001001",
+      "value": "9000001001",
+      "first_seen_date": "2026-11-02",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0073,
+      "call_count": 2
+    },
+    {
+      "id": "phone:9000001002",
+      "node_type": "phone_number",
+      "label": "9000001002",
+      "value": "9000001002",
+      "first_seen_date": "2026-11-05",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0029,
+      "call_count": 2
+    },
+    {
+      "id": "phone:9000002001",
+      "node_type": "phone_number",
+      "label": "9000002001",
+      "value": "9000002001",
+      "first_seen_date": "2026-11-07",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.003,
+      "call_count": 2
+    },
+    {
+      "id": "phone:9000002002",
+      "node_type": "phone_number",
+      "label": "9000002002",
+      "value": "9000002002",
+      "first_seen_date": "2026-11-10",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "phone:9000003001",
+      "node_type": "phone_number",
+      "label": "9000003001",
+      "value": "9000003001",
+      "first_seen_date": "2026-11-11",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0109,
+      "call_count": 2
+    },
+    {
+      "id": "phone:9000003002",
+      "node_type": "phone_number",
+      "label": "9000003002",
+      "value": "9000003002",
+      "first_seen_date": "2026-11-12",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0054,
+      "call_count": 2
+    },
+    {
+      "id": "phone:9000004001",
+      "node_type": "phone_number",
+      "label": "9000004001",
+      "value": "9000004001",
+      "first_seen_date": "2026-11-15",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0011,
+      "call_count": 2
+    },
+    {
+      "id": "phone:9000004002",
+      "node_type": "phone_number",
+      "label": "9000004002",
+      "value": "9000004002",
+      "first_seen_date": "2026-11-17",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "phone:9000005001",
+      "node_type": "phone_number",
+      "label": "9000005001",
+      "value": "9000005001",
+      "first_seen_date": "2026-11-18",
+      "ring_id": "SOLO_01",
+      "is_multi_call_ring": 0,
+      "degree": 1,
+      "betweenness": 0.0,
+      "call_count": 1
+    },
+    {
+      "id": "upi:customs.clear@mockupi",
+      "node_type": "upi_id",
+      "label": "customs.clear@mockupi",
+      "value": "customs.clear@mockupi",
+      "first_seen_date": "2026-11-07",
+      "ring_id": "RING_02",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0215,
+      "call_count": 3
+    },
+    {
+      "id": "upi:rbi.hold@simpay",
+      "node_type": "upi_id",
+      "label": "rbi.hold@simpay",
+      "value": "rbi.hold@simpay",
+      "first_seen_date": "2026-11-15",
+      "ring_id": "RING_04",
+      "is_multi_call_ring": 1,
+      "degree": 3,
+      "betweenness": 0.0079,
+      "call_count": 3
+    },
+    {
+      "id": "upi:rbi.kyc01@fakebank",
+      "node_type": "upi_id",
+      "label": "rbi.kyc01@fakebank",
+      "value": "rbi.kyc01@fakebank",
+      "first_seen_date": "2026-11-13",
+      "ring_id": "RING_03",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.0071,
+      "call_count": 2
+    },
+    {
+      "id": "upi:verify.desk01@okdemo",
+      "node_type": "upi_id",
+      "label": "verify.desk01@okdemo",
+      "value": "verify.desk01@okdemo",
+      "first_seen_date": "2026-11-04",
+      "ring_id": "RING_01",
+      "is_multi_call_ring": 1,
+      "degree": 2,
+      "betweenness": 0.009,
+      "call_count": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "call:conv_01",
+      "target": "ifsc:DEMO0001001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 3,
+      "quote": "4,50,000 to RBI safe account 990011000001, IFSC DEMO0001001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_01",
+      "target": "account:990011000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 3,
+      "quote": "Transfer Rs 4,50,000 to RBI safe account 990011000001, IFSC DEMO0001001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_01",
+      "target": "phone:9000001001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 5,
+      "quote": "transfer send screenshot on WhatsApp to 9000001001.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_02",
+      "target": "ifsc:DEMO0001001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "verification deposit to account 990011000002, IFSC DEMO0001001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_02",
+      "target": "account:990011000002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "2,50,000 verification deposit to account 990011000002, IFSC DEMO0001001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_02",
+      "target": "phone:9000001001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Yes correct. Call me on WhatsApp 9000001001 with the receipt.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_03",
+      "target": "account:990011000002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "send Rs 3,00,000 to verification account 990011000002, IFSC DEMO0001002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_03",
+      "target": "ifsc:DEMO0001002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "verification account 990011000002, IFSC DEMO0001002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_03",
+      "target": "upi:verify.desk01@okdemo",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Correct. If bank server fails, pay UPI verify.desk01@okdemo immediately.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_04",
+      "target": "upi:verify.desk01@okdemo",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "security deposit of Rs 1,80,000 via UPI to verify.desk01@okdemo right now.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_04",
+      "target": "phone:9000001002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "correct. Send receipt screenshot on WhatsApp to 9000001002.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_05",
+      "target": "ifsc:DEMO0001002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "1,50,000 to safe account 990011000003, IFSC DEMO0001002. Keep camera on.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_05",
+      "target": "account:990011000003",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Transfer Rs 1,50,000 to safe account 990011000003, IFSC DEMO0001002. Keep camera on.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_05",
+      "target": "phone:9000001002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Haan correct. Contact helpline 9000001002 after NEFT.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_06",
+      "target": "upi:customs.clear@mockupi",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Rs 2,00,000 clearance deposit by UPI to customs.clear@mockupi.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_06",
+      "target": "phone:9000002001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Yes correct. Call back on 9000002001 if line drops.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_07",
+      "target": "ifsc:MOCK0002001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "refundable bond to account 990022000001, IFSC MOCK0002001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_07",
+      "target": "account:990022000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Settle Rs 90,000 refundable bond to account 990022000001, IFSC MOCK0002001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_07",
+      "target": "phone:9000002001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Correct. Send confirmation on WhatsApp to 9000002001.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_08",
+      "target": "upi:customs.clear@mockupi",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_08",
+      "target": "ifsc:MOCK0002001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Rs 1,25,000 to account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_08",
+      "target": "account:990022000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Transfer Rs 1,25,000 to account 990022000001, IFSC MOCK0002001, or UPI customs.clear@mockupi.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_09",
+      "target": "ifsc:MOCK0002002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Rs 85,000 to account 990022000002, IFSC MOCK0002002. Text me at 9000002002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_09",
+      "target": "account:990022000002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Transfer Rs 85,000 to account 990022000002, IFSC MOCK0002002. Text me at 9000002002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_09",
+      "target": "phone:9000002002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "990022000002, IFSC MOCK0002002. Text me at 9000002002.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_09",
+      "target": "upi:customs.clear@mockupi",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Haan correct. Also you can use backup UPI customs.clear@mockupi.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_10",
+      "target": "account:990033000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Pay verification amount Rs 95,000. Note account number nine nine zero zero three three zero zero zero zero zero one.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_10",
+      "target": "ifsc:TEST0003001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Yes correct. IFSC is TEST0003001. Call me back on 9000003001 if disconnected.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_10",
+      "target": "phone:9000003001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "correct. IFSC is TEST0003001. Call me back on 9000003001 if disconnected.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_11",
+      "target": "account:990033000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Transfer Rs 70,000 to safe account 990033000001, IFSC TEST0003001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_11",
+      "target": "ifsc:TEST0003001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "70,000 to safe account 990033000001, IFSC TEST0003001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_11",
+      "target": "phone:9000003002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Correct. Send slip on WhatsApp to 9000003002.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_12",
+      "target": "ifsc:TEST0003002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "or transfer to account 990033000002, IFSC TEST0003002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_12",
+      "target": "upi:rbi.kyc01@fakebank",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Send by UPI to rbi.kyc01@fakebank or transfer to account 990033000002, IFSC",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_12",
+      "target": "account:990033000002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "rbi.kyc01@fakebank or transfer to account 990033000002, IFSC TEST0003002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_12",
+      "target": "phone:9000003001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Haan correct. Contact 9000003001 if UPI fails.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_13",
+      "target": "phone:9000003002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "UPI rbi.kyc01@fakebank. Send screenshot to 9000003002.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_13",
+      "target": "upi:rbi.kyc01@fakebank",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Send Rs 40,000 immediately to UPI rbi.kyc01@fakebank. Send screenshot to 9000003002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_14",
+      "target": "ifsc:TEST0004001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "verification-ku anuppanum. Account 990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_14",
+      "target": "upi:rbi.hold@simpay",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_14",
+      "target": "account:990044000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "1,20,000 RBI verification-ku anuppanum. Account 990044000001, IFSC TEST0004001. Illa-na GPay rbi.hold@simpay.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_14",
+      "target": "phone:9000004001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Aama correct. Phone 9000004001.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_15",
+      "target": "upi:rbi.hold@simpay",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Abhi Rs 65,000 safe deposit bhejo rbi.hold@simpay par ya call karo 9000004001.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_15",
+      "target": "phone:9000004001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "deposit bhejo rbi.hold@simpay par ya call karo 9000004001.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_16",
+      "target": "ifsc:TEST0004001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Rs 1,10,000 to account 990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_16",
+      "target": "account:990044000002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Transfer Rs 1,10,000 to account 990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_16",
+      "target": "phone:9000004002",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "990044000002, IFSC TEST0004001. Whatsapp receipt to 9000004002.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_16",
+      "target": "upi:rbi.hold@simpay",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 4,
+      "quote": "Correct. Also backup UPI is rbi.hold@simpay.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_17",
+      "target": "ifsc:MOCK0005001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "75,000 fine to account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_17",
+      "target": "account:990055000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Pay Rs 75,000 fine to account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status.",
+      "confirmed": 1
+    },
+    {
+      "source": "call:conv_17",
+      "target": "phone:9000005001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "account 990055000001, IFSC MOCK0005001. Dial 9000005001 for status.",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_18",
+      "target": "ifsc:TEST0006001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Note account 990066000001, IFSC TEST0006001. Why are you so slow? Install AnyDesk now!",
+      "confirmed": 0
+    },
+    {
+      "source": "call:conv_18",
+      "target": "account:990066000001",
+      "edge_type": "MENTIONED_IN",
+      "turn_index": 2,
+      "quote": "Note account 990066000001, IFSC TEST0006001. Why are you so slow?",
+      "confirmed": 0
+    }
+  ],
+  "shared_links": [
+    {
+      "source": "call:conv_02",
+      "target": "call:conv_03",
+      "via": "account:990011000002",
+      "edge_type": "SHARED_ACCOUNT"
+    },
+    {
+      "source": "call:conv_07",
+      "target": "call:conv_08",
+      "via": "account:990022000001",
+      "edge_type": "SHARED_ACCOUNT"
+    },
+    {
+      "source": "call:conv_10",
+      "target": "call:conv_11",
+      "via": "account:990033000001",
+      "edge_type": "SHARED_ACCOUNT"
+    },
+    {
+      "source": "call:conv_01",
+      "target": "call:conv_02",
+      "via": "ifsc:DEMO0001001",
+      "edge_type": "SHARED_IFSC"
+    },
+    {
+      "source": "call:conv_03",
+      "target": "call:conv_05",
+      "via": "ifsc:DEMO0001002",
+      "edge_type": "SHARED_IFSC"
+    },
+    {
+      "source": "call:conv_07",
+      "target": "call:conv_08",
+      "via": "ifsc:MOCK0002001",
+      "edge_type": "SHARED_IFSC"
+    },
+    {
+      "source": "call:conv_10",
+      "target": "call:conv_11",
+      "via": "ifsc:TEST0003001",
+      "edge_type": "SHARED_IFSC"
+    },
+    {
+      "source": "call:conv_14",
+      "target": "call:conv_16",
+      "via": "ifsc:TEST0004001",
+      "edge_type": "SHARED_IFSC"
+    },
+    {
+      "source": "call:conv_01",
+      "target": "call:conv_02",
+      "via": "phone:9000001001",
+      "edge_type": "SHARED_PHONE"
+    },
+    {
+      "source": "call:conv_04",
+      "target": "call:conv_05",
+      "via": "phone:9000001002",
+      "edge_type": "SHARED_PHONE"
+    },
+    {
+      "source": "call:conv_06",
+      "target": "call:conv_07",
+      "via": "phone:9000002001",
+      "edge_type": "SHARED_PHONE"
+    },
+    {
+      "source": "call:conv_10",
+      "target": "call:conv_12",
+      "via": "phone:9000003001",
+      "edge_type": "SHARED_PHONE"
+    },
+    {
+      "source": "call:conv_11",
+      "target": "call:conv_13",
+      "via": "phone:9000003002",
+      "edge_type": "SHARED_PHONE"
+    },
+    {
+      "source": "call:conv_14",
+      "target": "call:conv_15",
+      "via": "phone:9000004001",
+      "edge_type": "SHARED_PHONE"
+    },
+    {
+      "source": "call:conv_06",
+      "target": "call:conv_08",
+      "via": "upi:customs.clear@mockupi",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_06",
+      "target": "call:conv_09",
+      "via": "upi:customs.clear@mockupi",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_08",
+      "target": "call:conv_09",
+      "via": "upi:customs.clear@mockupi",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_14",
+      "target": "call:conv_15",
+      "via": "upi:rbi.hold@simpay",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_14",
+      "target": "call:conv_16",
+      "via": "upi:rbi.hold@simpay",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_15",
+      "target": "call:conv_16",
+      "via": "upi:rbi.hold@simpay",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_12",
+      "target": "call:conv_13",
+      "via": "upi:rbi.kyc01@fakebank",
+      "edge_type": "SHARED_UPI"
+    },
+    {
+      "source": "call:conv_03",
+      "target": "call:conv_04",
+      "via": "upi:verify.desk01@okdemo",
+      "edge_type": "SHARED_UPI"
+    }
+  ],
+  "rings": [
+    {
+      "ring_id": "RING_01",
+      "is_multi_call": true,
+      "call_count": 5,
+      "calls": [
+        "conv_01",
+        "conv_02",
+        "conv_03",
+        "conv_04",
+        "conv_05"
+      ],
+      "entity_count": 8
+    },
+    {
+      "ring_id": "RING_02",
+      "is_multi_call": true,
+      "call_count": 4,
+      "calls": [
+        "conv_06",
+        "conv_07",
+        "conv_08",
+        "conv_09"
+      ],
+      "entity_count": 7
+    },
+    {
+      "ring_id": "RING_03",
+      "is_multi_call": true,
+      "call_count": 4,
+      "calls": [
+        "conv_10",
+        "conv_11",
+        "conv_12",
+        "conv_13"
+      ],
+      "entity_count": 7
+    },
+    {
+      "ring_id": "RING_04",
+      "is_multi_call": true,
+      "call_count": 3,
+      "calls": [
+        "conv_14",
+        "conv_15",
+        "conv_16"
+      ],
+      "entity_count": 6
+    },
+    {
+      "ring_id": "SOLO_01",
+      "is_multi_call": false,
+      "call_count": 1,
+      "calls": [
+        "conv_17"
+      ],
+      "entity_count": 3
+    },
+    {
+      "ring_id": "SOLO_02",
+      "is_multi_call": false,
+      "call_count": 1,
+      "calls": [
+        "conv_18"
+      ],
+      "entity_count": 2
+    }
+  ]
+}

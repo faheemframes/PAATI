@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "raw_uci_rows": 5574,
+  "raw_synthetic_rows": 140,
+  "label_conflicts_dropped": 0,
+  "duplicates_removed": 415,
+  "deduplicated_total": 5299,
+  "train": {
+    "total": 3709,
+    "label_counts": {
+      "0": 3204,
+      "1": 505
+    },
+    "source_counts": {
+      "uci_real": 3611,
+      "synthetic_paatti": 56,
+      "synthetic_legit_hard_neg": 42
+    }
+  },
+  "val": {
+    "total": 795,
+    "label_counts": {
+      "0": 686,
+      "1": 109
+    },
+    "source_counts": {
+      "uci_real": 774,
+      "synthetic_paatti": 12,
+      "synthetic_legit_hard_neg": 9
+    }
+  },
+  "test": {
+    "total": 795,
+    "label_counts": {
+      "0": 687,
+      "1": 108
+    },
+    "source_counts": {
+      "uci_real": 774,
+      "synthetic_legit_hard_neg": 9,
+      "synthetic_paatti": 12
+    }
+  },
+  "robustness": {
+    "total": 100,
+    "label_counts": {
+      "1": 60,
+      "0": 40
+    },
+    "source_counts": {
+      "llm_paraphrased_scam": 60,
+      "llm_paraphrased_legit": 40
+    }
+  },
+  "sha256_uci": "7d039a24a6083ed9ef0f806ebad56bbb976e3aeb8de05669173bfdc4996c239d"
+}

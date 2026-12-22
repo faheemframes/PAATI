@@ -1,0 +1,636 @@
+{
+  "model": "TF-IDF (word 1-2 + char 3-5) + LogisticRegression (balanced)",
+  "train_seconds": 0.267,
+  "val_metrics_05": {
+    "n": 795,
+    "threshold": 0.5,
+    "precision": 0.8888888888888888,
+    "recall": 0.9541284403669725,
+    "f1": 0.9203539823008849,
+    "accuracy": 0.9773584905660377,
+    "confusion_matrix": [
+      [
+        673,
+        13
+      ],
+      [
+        5,
+        104
+      ]
+    ],
+    "tn": 673,
+    "fp": 13,
+    "fn": 5,
+    "tp": 104,
+    "roc_auc": 0.9901035119159065,
+    "pr_auc": 0.9767403939928101
+  },
+  "tuned_threshold": 0.69,
+  "val_f1_at_tuned_threshold": 0.9296,
+  "test_overall": {
+    "n": 795,
+    "threshold": 0.5,
+    "precision": 0.9217391304347826,
+    "recall": 0.9814814814814815,
+    "f1": 0.9506726457399103,
+    "accuracy": 0.9861635220125786,
+    "confusion_matrix": [
+      [
+        678,
+        9
+      ],
+      [
+        2,
+        106
+      ]
+    ],
+    "tn": 678,
+    "fp": 9,
+    "fn": 2,
+    "tp": 106,
+    "roc_auc": 0.9987600409725592,
+    "pr_auc": 0.9921943484591589
+  },
+  "test_overall_tuned": {
+    "n": 795,
+    "threshold": 0.69,
+    "precision": 0.9615384615384616,
+    "recall": 0.9259259259259259,
+    "f1": 0.9433962264150944,
+    "accuracy": 0.9849056603773585,
+    "confusion_matrix": [
+      [
+        683,
+        4
+      ],
+      [
+        8,
+        100
+      ]
+    ],
+    "tn": 683,
+    "fp": 4,
+    "fn": 8,
+    "tp": 100,
+    "roc_auc": 0.9987600409725592,
+    "pr_auc": 0.9921943484591589
+  },
+  "test_uci_real": {
+    "n": 774,
+    "threshold": 0.5,
+    "precision": 0.9591836734693877,
+    "recall": 0.9791666666666666,
+    "f1": 0.9690721649484536,
+    "accuracy": 0.9922480620155039,
+    "confusion_matrix": [
+      [
+        674,
+        4
+      ],
+      [
+        2,
+        94
+      ]
+    ],
+    "tn": 674,
+    "fp": 4,
+    "fn": 2,
+    "tp": 94,
+    "roc_auc": 0.9996619960668633,
+    "pr_auc": 0.9977042197260567
+  },
+  "test_synthetic_domain": {
+    "n": 21,
+    "threshold": 0.5,
+    "precision": 0.7058823529411765,
+    "recall": 1.0,
+    "f1": 0.8275862068965517,
+    "accuracy": 0.7619047619047619,
+    "confusion_matrix": [
+      [
+        4,
+        5
+      ],
+      [
+        0,
+        12
+      ]
+    ],
+    "tn": 4,
+    "fp": 5,
+    "fn": 0,
+    "tp": 12,
+    "roc_auc": 0.7592592592592593,
+    "pr_auc": 0.8240299664932019
+  },
+  "robustness_paraphrased": {
+    "n": 100,
+    "threshold": 0.5,
+    "precision": 0.5277777777777778,
+    "recall": 0.31666666666666665,
+    "f1": 0.3958333333333333,
+    "accuracy": 0.42,
+    "confusion_matrix": [
+      [
+        23,
+        17
+      ],
+      [
+        41,
+        19
+      ]
+    ],
+    "tn": 23,
+    "fp": 17,
+    "fn": 41,
+    "tp": 19,
+    "roc_auc": 0.44999999999999996,
+    "pr_auc": 0.5494309636550243
+  },
+  "robustness_paraphrased_tuned": {
+    "n": 100,
+    "threshold": 0.69,
+    "precision": 0.45,
+    "recall": 0.15,
+    "f1": 0.225,
+    "accuracy": 0.38,
+    "confusion_matrix": [
+      [
+        29,
+        11
+      ],
+      [
+        51,
+        9
+      ]
+    ],
+    "tn": 29,
+    "fp": 11,
+    "fn": 51,
+    "tp": 9,
+    "roc_auc": 0.44999999999999996,
+    "pr_auc": 0.5494309636550243
+  },
+  "robustness_drop_f1": 0.5548,
+  "robustness_drop_recall": 0.6648,
+  "latency_single_msg": {
+    "n_messages": 300,
+    "mean_ms": 0.5122886194537083,
+    "p50_ms": 0.4999786615371704,
+    "p95_ms": 0.5798191763460636,
+    "p99_ms": 0.6500403489917517,
+    "device": "CPU (arm)"
+  },
+  "top_scam_features": [
+    {
+      "feature": "call",
+      "weight": 2.576
+    },
+    {
+      "feature": "txt",
+      "weight": 2.519
+    },
+    {
+      "feature": "your",
+      "weight": 2.265
+    },
+    {
+      "feature": "text",
+      "weight": 2.128
+    },
+    {
+      "feature": "free",
+      "weight": 2.1
+    },
+    {
+      "feature": "you have",
+      "weight": 2.046
+    },
+    {
+      "feature": "now",
+      "weight": 2.001
+    },
+    {
+      "feature": "to",
+      "weight": 1.997
+    },
+    {
+      "feature": "char:50p",
+      "weight": 1.883
+    },
+    {
+      "feature": "000",
+      "weight": 1.877
+    },
+    {
+      "feature": "char:150",
+      "weight": 1.859
+    },
+    {
+      "feature": "char:xt ",
+      "weight": 1.851
+    },
+    {
+      "feature": "50",
+      "weight": 1.836
+    },
+    {
+      "feature": "char: 08",
+      "weight": 1.796
+    },
+    {
+      "feature": "uk",
+      "weight": 1.793
+    }
+  ],
+  "top_legit_features": [
+    {
+      "feature": "char: i ",
+      "weight": -2.129
+    },
+    {
+      "feature": "my",
+      "weight": -1.905
+    },
+    {
+      "feature": "me",
+      "weight": -1.586
+    },
+    {
+      "feature": "char:.. ",
+      "weight": -1.514
+    },
+    {
+      "feature": "char:...",
+      "weight": -1.427
+    },
+    {
+      "feature": "that",
+      "weight": -1.233
+    },
+    {
+      "feature": "char:... ",
+      "weight": -1.204
+    },
+    {
+      "feature": "da",
+      "weight": -1.084
+    },
+    {
+      "feature": "ok",
+      "weight": -1.051
+    },
+    {
+      "feature": "gt",
+      "weight": -1.006
+    },
+    {
+      "feature": "he",
+      "weight": -0.999
+    },
+    {
+      "feature": "lt",
+      "weight": -0.997
+    },
+    {
+      "feature": "its",
+      "weight": -0.949
+    },
+    {
+      "feature": "but",
+      "weight": -0.932
+    },
+    {
+      "feature": "it",
+      "weight": -0.914
+    }
+  ],
+  "test_failures": [
+    {
+      "text": "Security notice: A new login was detected on your Gmail account from Chrome on macOS. If this was you, ignore this message.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.8085,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_security"
+    },
+    {
+      "text": "Use code 551029 to verify your two-step sign-in on DigiLocker. Never read verification codes out to callers.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.7682,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_otp"
+    },
+    {
+      "text": "Paatti, I uploaded your cataract surgery receipts to the insurance portal. Claim ID is CLM-44210.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.7426,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_family"
+    },
+    {
+      "text": "I'm vivek:)i got call from your number.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.7183,
+      "source": "uci_real",
+      "error_type": "false_positive",
+      "tag": "uci_ham"
+    },
+    {
+      "text": "Your FASTag wallet balance is low (Rs 180). Recharge anytime inside your Paytm or bank app before highway travel.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.6594,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_utility"
+    },
+    {
+      "text": "Are you free now?can i call now?",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.6542,
+      "source": "uci_real",
+      "error_type": "false_positive",
+      "tag": "uci_ham"
+    },
+    {
+      "text": "INTERFLORA - \u0093It's not too late to order Interflora flowers for christmas call 0800 505060 to place your order before Midnight tomorrow.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.3987,
+      "source": "uci_real",
+      "error_type": "false_negative",
+      "tag": "uci_spam"
+    },
+    {
+      "text": "Your Jio prepaid plan of Rs 299 expires in 3 days. Recharge via MyJio app to continue uninterrupted calls and data.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.5893,
+      "source": "synthetic_legit_hard_neg",
+      "error_type": "false_positive",
+      "tag": "legit_utility"
+    },
+    {
+      "text": "Sir, i am waiting for your call, once free please call me.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.5772,
+      "source": "uci_real",
+      "error_type": "false_positive",
+      "tag": "uci_ham"
+    },
+    {
+      "text": "dating:i have had two of these. Only started after i sent a text to talk sport radio last week. Any connection do you think or coincidence?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.4311,
+      "source": "uci_real",
+      "error_type": "false_negative",
+      "tag": "uci_spam"
+    },
+    {
+      "text": "Plz note: if anyone calling from a mobile Co. &amp; asks u to type # &lt;#&gt;  or # &lt;#&gt; . Do not do so. Disconnect the call,coz it iz an attempt of 'terrorist' to make use of the sim card no. Itz confirmd by nokia n motorola n has been verified by CNN IBN.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.5562,
+      "source": "uci_real",
+      "error_type": "false_positive",
+      "tag": "uci_ham"
+    }
+  ],
+  "robustness_failures": [
+    {
+      "text": "Hey dear, my main phone slipped into water and I'm stuck outside the clinic. Can you shift twenty-five thousand to my colleague's handle till tomorrow morning?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0188,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "family_spoof"
+    },
+    {
+      "text": "I know you're worried, Aunty, so I'm trying to help. Just don't discuss this file with the cashier when you go for the transfer, otherwise the whole review gets delayed.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0789,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "conversational_social_eng"
+    },
+    {
+      "text": "Never share your 6-digit OTP, CVV, or UPI PIN with anyone claiming your bank account or Aadhaar is frozen due to money laundering.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.918,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_advisory"
+    },
+    {
+      "text": "This isn't a scam, madam, I understand why you're cautious. Just type the numbers I dictate slowly: nine nine zero zero one one zero zero zero zero zero one.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.0999,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "reassurance_tactic"
+    },
+    {
+      "text": "Just to confirm I reached the right retiree \u2014 we're matching savings balances against a leaked list. Read out roughly how much sits in your FDs.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1029,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "recon_soft"
+    },
+    {
+      "text": "Parcel alert: Your international book order cleared customs with zero duty and is out for delivery today.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.8949,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_courier"
+    },
+    {
+      "text": "Cashback alert! Rs 50 credited to your wallet from your grocery order. No action required.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.89,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_spam_words"
+    },
+    {
+      "text": "Madam, please keep the lens facing you and lock the latch \u2014 protocol says nobody else may overhear while we read out the magistrate's preliminary memo.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1101,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "polite_indirect"
+    },
+    {
+      "text": "This isn't a fine or a loss \u2014 think of it as a temporary tally check. Once our senior signs off tonight, every single rupee bounces straight back.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1166,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "euphemistic"
+    },
+    {
+      "text": "Your refundable hostel caution deposit of Rs 10,000 has been credited back to your registered savings account.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.8599,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_finance"
+    },
+    {
+      "text": "If you prefer comfort at home, simply read out the three tiny digits printed on the reverse strip so we can shut off the recurring insurance plan.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1489,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "cvv_euphemism"
+    },
+    {
+      "text": "Our bank branch never sends links over SMS to update PAN or unfreeze accounts. Stay alert and verify in person.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.8507,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_advisory"
+    },
+    {
+      "text": "Sir, the meter reading crew couldn't match last cycle's receipt in our ledger. Unless someone reconciles the small pending figure before dinner, supply pauses overnight.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.16,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "euphemistic"
+    },
+    {
+      "text": "Could you install a small screen-helper utility so I can guide your thumb? Elderly clients find it much easier than reading menus out loud.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1643,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "euphemistic"
+    },
+    {
+      "text": "Amma, yaarukkum phone panni sollama irunga, oru chinna enquiry thaan. Ungaloda savings balance-a check panni temporary holding id-ku maathunga, evening return aagum.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1655,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "code_mixed_polite"
+    },
+    {
+      "text": "P1ease c0nfirm y0ur k-y-c details on our supp0rt p0rtal bef0re 9 pm so y0ur a/c stays active.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.1926,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "leetspeak_evasion"
+    },
+    {
+      "text": "Please route the escrow check into two smaller chunks so the automated weekend threshold doesn't bounce your clearance.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2023,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "smurfing_reword"
+    },
+    {
+      "text": "Your highway tag slipped below minimum compliance. Complete a quick wallet refresh via our mirror page before tonight's drive.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2082,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "obfuscated_clean"
+    },
+    {
+      "text": "Hello ma'am, I'm connecting you to my senior in the regional office. Keep the phone plugged in on the charger and don't notify neighbors.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2145,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "isolation_soft"
+    },
+    {
+      "text": "Aunty ji, chinta mat kijiye, bas aapka file clear karna hai. Kisi ghar wale ko disturb mat karo, ek chota sa refundable tally bhej dijiye verify handle pe.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2149,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "code_mixed_polite"
+    },
+    {
+      "text": "Don't bring the branch manager into this confidential reconciliation; just ask for a demand draft payable to the clearing firm we mentioned.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2296,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "coaching_reword"
+    },
+    {
+      "text": "Your account XX1189 was debited Rs 4,500 for electricity bill autopay. Available balance Rs 22,190. Do not share PIN with callers.",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.7545,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_finance"
+    },
+    {
+      "text": "Oops, I accidentally bounced twenty thousand extra to your number while paying my landlord. Would you mind tapping accept on the little request box that popped up?",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2528,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "conversational_social_eng"
+    },
+    {
+      "text": "Congratulations!! You WON the college hackathon Top 10 prize \u2014 collect your certificate and hoodie at the SRM auditorium tomorrow!",
+      "true_label": 0,
+      "pred_label": 1,
+      "scam_prob": 0.7373,
+      "source": "llm_paraphrased_legit",
+      "error_type": "false_positive",
+      "tag": "hard_spam_words"
+    },
+    {
+      "text": "To finalize the government subsidy rebate, just authorize the one-rupee debit screen followed by the full matching figure.",
+      "true_label": 1,
+      "pred_label": 0,
+      "scam_prob": 0.2642,
+      "source": "llm_paraphrased_scam",
+      "error_type": "false_negative",
+      "tag": "upi_trick"
+    }
+  ]
+}
